@@ -1,0 +1,148 @@
+﻿stream_name,track_count,previous_catalogue_count,imported_evidence_rows,member_rows,candidate_rows,nonmember_rows,unclassified_rows,papers,possible_alias_evidence_rows,status
+20.0-1,1,1,51,0,51,0,0,gs_mateu2018,0,imported
+300S,1,3,34,11,0,15,8,gs_fu2018; new_Usman2024_300S,0,imported
+AAU-ATLAS,3,9,301,71,230,0,0,gs_ibata2024; gs_li2021; gs_shipp2019,0,imported
+AAU-AliqaUma,1,8,33,25,8,0,0,gs_li2021; gs_shipp2019,0,imported
+ACS,1,2,2104,0,2104,0,0,gs_ramos2021,0,imported
+Acheron,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Alpheus,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Aquarius,1,4,15,0,15,0,0,gs_williams2011,0,imported
+C-10,1,1,158,0,158,0,0,gs_ibata2024,0,imported
+C-11,1,1,112,0,112,0,0,gs_ibata2024,0,imported
+C-12,1,1,929,0,929,0,0,gs_ibata2024,0,imported
+C-13,1,1,100,0,100,0,0,gs_ibata2024,0,imported
+C-19,2,8,252,64,138,17,33,gs_ibata2024; gs_martin2022; lit_Mohammed2026; lit_Yuan2022; new_Yuan2025C19,0,imported
+C-20,1,1,29,0,29,0,0,gs_ibata2024,0,imported
+C-22,1,1,39,0,39,0,0,gs_ibata2024,0,imported
+C-23,1,1,29,0,29,0,0,gs_ibata2024,0,imported
+C-24,1,1,244,0,244,0,0,gs_ibata2024,0,imported
+C-25,1,1,121,0,121,0,0,gs_ibata2024,0,imported
+C-4,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+C-5,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+C-7,2,1,239,0,239,0,0,gs_ibata2024,0,imported
+C-8,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+C-9,1,1,183,0,183,0,0,gs_ibata2024,0,imported
+Cetus,1,3,8,0,8,0,0,new_Li2017multi,0,imported
+Cetus-New,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Cetus-Palca,2,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Cocytos,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Corvus,1,1,62,0,62,0,0,gs_mateu2018,0,imported
+Elqui,1,5,17,0,17,0,0,gs_shipp2019,0,imported
+Eridanus,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Fimbulthul,1,4,3726,2,3724,0,0,gs_ibata2019; gs_ibata2024,0,imported
+GD-1,3,9,4625,1732,2632,0,261,gs_ibata2024; lit_Bonaca2020; lit_Tavangar2025; lit_Valluri2025; new_Li2017multi; new_Viswanathan2023_RPM,0,imported
+Gaia-1,2,1,200,0,200,0,0,gs_ibata2024,0,imported
+Gaia-10,2,1,141,0,141,0,0,gs_ibata2024,0,imported
+Gaia-11,2,1,84,0,84,0,0,gs_ibata2024,0,imported
+Gaia-12,2,1,46,0,46,0,0,gs_ibata2024,0,imported
+Gaia-2,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Gaia-3,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Gaia-4,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Gaia-5,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Gaia-6,2,1,145,0,145,0,0,gs_ibata2024,0,imported
+Gaia-7,2,1,282,0,282,0,0,gs_ibata2024,0,imported
+Gaia-8,2,1,453,0,453,0,0,gs_ibata2024,0,imported
+Gaia-9,2,1,233,0,233,0,0,gs_ibata2024,0,imported
+Gunnthra,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Hermus,1,1,19,0,19,0,0,new_Hermus2019,0,imported
+Hrid,2,1,666,0,666,0,0,gs_ibata2024,0,imported
+Hydrus,1,1,39,0,39,0,0,gs_ibata2024,0,imported
+Hyllus,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Indus,2,6,1046,0,1046,0,0,gs_ibata2024; gs_shipp2019,0,imported
+Jet,2,1,144,0,144,0,0,gs_ferguson2022,0,imported
+Jhelum,2,9,2417,0,2416,0,1,gs_ibata2024; new_JhelumAPOGEE2021; new_JhelumWoudenberg2024; new_Viswanathan2023_RPM,0,imported
+Jhelum-a,2,1,13,0,13,0,0,gs_shipp2019,0,imported
+Jhelum-b,2,1,9,0,9,0,0,gs_shipp2019,0,imported
+Kshir,2,1,141,0,141,0,0,gs_ibata2024,0,imported
+Kwando,3,1,138,0,138,0,0,gs_ibata2024,0,imported
+LMS-1,3,2,359,0,359,0,0,gs_ibata2024; gs_malhan2021,0,imported
+Leiptr,2,2,413,1,412,0,0,gs_ibata2019; gs_ibata2024,0,imported
+Lethe,1,1,3,3,0,0,0,gs_sohn2016,0,imported
+M2,3,3,140,0,140,0,0,gs_grillmair2022; gs_ibata2024,0,imported
+M3-Svol,1,2,0,0,0,0,0,,235,alias_or_progenitor_association_pending
+M30,2,1,54,0,54,0,0,gs_ibata2024,0,imported
+M5,4,1,91,0,91,0,0,gs_ibata2024,0,imported
+M68,1,3,0,0,0,0,0,,297,alias_or_progenitor_association_pending
+M68-Fjorm,3,3,297,0,297,0,0,gs_ibata2024,0,imported
+M92,4,1,202,0,202,0,0,gs_ibata2024,0,imported
+Molonglo,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Monoceros,1,2,10079,0,10079,0,0,gs_ramos2021,0,imported
+Murrumbidgee,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+NGC1261,2,2,173,0,173,0,0,gs_ibata2024,0,imported
+NGC1261a,1,2,136,0,136,0,0,gs_ibata2024,0,imported
+NGC1261b,1,2,70,0,70,0,0,gs_ibata2024,0,imported
+NGC1851,2,1,105,0,105,0,0,gs_ibata2024,0,imported
+NGC2298,3,1,125,0,125,0,0,gs_ibata2024,0,imported
+NGC2808,2,1,292,0,292,0,0,gs_ibata2024,0,imported
+NGC288,3,1,173,0,173,0,0,gs_ibata2024,0,imported
+NGC3201,1,3,0,0,0,0,0,,779,alias_or_progenitor_association_pending
+NGC3201-Gjoll,3,5,779,0,773,1,5,gs_ibata2019; gs_ibata2024; lit_Hansen2020,0,imported
+NGC5053,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+NGC5466,4,2,79,0,79,0,0,gs_ibata2024; gs_jensen2021,0,imported
+NGC6101,2,1,94,0,94,0,0,gs_ibata2024,0,imported
+NGC6362,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+NGC6397,2,1,1207,0,1207,0,0,gs_ibata2024,0,imported
+NGC7492,1,1,26,0,26,0,0,gs_ibata2024,0,imported
+New-1,1,1,11,0,11,0,0,gs_ibata2024,0,imported
+New-10,1,1,47,0,47,0,0,gs_ibata2024,0,imported
+New-11,1,1,18,0,18,0,0,gs_ibata2024,0,imported
+New-12,1,1,89,0,89,0,0,gs_ibata2024,0,imported
+New-13,1,1,47,0,47,0,0,gs_ibata2024,0,imported
+New-14,1,1,18,0,18,0,0,gs_ibata2024,0,imported
+New-15,1,1,152,0,152,0,0,gs_ibata2024,0,imported
+New-16,1,1,44,0,44,0,0,gs_ibata2024,0,imported
+New-17,1,1,13,0,13,0,0,gs_ibata2024,0,imported
+New-18,1,1,107,0,107,0,0,gs_ibata2024,0,imported
+New-19,1,1,40,0,40,0,0,gs_ibata2024,0,imported
+New-2,1,1,90,0,90,0,0,gs_ibata2024,0,imported
+New-20,1,1,12,0,12,0,0,gs_ibata2024,0,imported
+New-21,1,1,762,0,762,0,0,gs_ibata2024,0,imported
+New-22,1,1,55,0,55,0,0,gs_ibata2024,0,imported
+New-23,1,1,44,0,44,0,0,gs_ibata2024,0,imported
+New-24,1,1,56,0,56,0,0,gs_ibata2024,0,imported
+New-25,1,1,121,0,121,0,0,gs_ibata2024,0,imported
+New-26,1,1,43,0,43,0,0,gs_ibata2024,0,imported
+New-27,1,1,37,0,37,0,0,gs_ibata2024,0,imported
+New-3,1,1,120,0,120,0,0,gs_ibata2024,0,imported
+New-4,1,1,29,0,29,0,0,gs_ibata2024,0,imported
+New-5,1,1,13,0,13,0,0,gs_ibata2024,0,imported
+New-6,1,1,146,0,146,0,0,gs_ibata2024,0,imported
+New-7,1,1,37,0,37,0,0,gs_ibata2024,0,imported
+New-8,1,1,7,0,7,0,0,gs_ibata2024,0,imported
+New-9,1,1,10,0,10,0,0,gs_ibata2024,0,imported
+OmegaCen-Fimbulthul,3,4,0,0,0,0,0,,3726,alias_or_progenitor_association_pending
+Ophiuchus,3,3,669,237,391,0,41,gs_caldwell2020; gs_ibata2024; lit_Yang2025,0,imported
+Orinoco,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Orphan-Chenab,4,12,1326,362,964,0,0,gs_ibata2024; gs_koposov2019; gs_koposov2023; gs_shipp2019; gs_sohn2016,0,imported
+PS1-A,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+PS1-B,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+PS1-C,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+PS1-D,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+PS1-E,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Pal13,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Pal15,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Pal5,4,8,3440,5,3435,0,0,gs_ibata2024; gs_pricewhelan2019; lit_Kuzma2022; new_Li2017multi,0,imported
+Palca,1,1,25,25,0,0,0,gs_li2021,0,imported
+Parallel,1,1,3,3,0,0,0,gs_sohn2016,0,imported
+Pegasus,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Perpendicular,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Phlegethon,2,1,632,0,632,0,0,gs_ibata2024,0,imported
+Phoenix,2,6,71,0,71,0,0,gs_ibata2024; gs_shipp2019,0,imported
+Ravi,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+SGP-S,2,1,36,0,36,0,0,gs_ibata2024,0,imported
+Sagittarius,1,4,295458,0,295458,0,0,gs_antoja2020; new_Viswanathan2023_RPM,0,imported
+Sangarius,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Scamander,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Slidr,2,2,352,14,330,8,0,gs_ibata2019; gs_ibata2024,0,imported
+Spectre,1,1,8,0,0,0,8,gs_chandra2022,0,imported
+Styx,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Svol,2,3,235,0,234,1,0,gs_ibata2019; gs_ibata2024,0,imported
+Sylgr,2,2,258,0,256,0,2,gs_ibata2024; new_Roederer2019Sylgr,0,imported
+Tri-Pis,1,1,11,0,11,0,0,gs_martin2013,0,imported
+TucanaIII,2,6,157,32,125,0,0,gs_ibata2024; gs_shipp2019; lit_Li2018,0,imported
+Turbio,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Turranburra,1,3,14,0,11,0,3,gs_shipp2019; new_TurranburraWillka2026,0,imported
+Wambelong,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Willka_Yaku,1,1,3,0,0,0,3,new_TurranburraWillka2026,0,imported
+Yangtze,1,0,0,0,0,0,0,,0,no_obtained_member_catalogue
+Ylgr,2,2,922,2,919,1,0,gs_ibata2019; gs_ibata2024,0,imported

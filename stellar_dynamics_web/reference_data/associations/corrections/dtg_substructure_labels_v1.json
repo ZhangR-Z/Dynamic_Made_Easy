@@ -1,0 +1,1453 @@
+{
+  "schema_version": "1.0",
+  "entries": [
+    {
+      "substructure": "Gaia-Enceladus",
+      "group_keys": [
+        "Dodd2023:original_clusters:4",
+        "Dodd2023:original_clusters:6",
+        "Dodd2023:original_clusters:7",
+        "Dodd2023:original_clusters:8",
+        "Dodd2023:original_clusters:13",
+        "Dodd2023:original_clusters:16",
+        "Dodd2023:original_clusters:17",
+        "Dodd2023:original_clusters:20",
+        "Dodd2023:original_clusters:21",
+        "Dodd2023:original_clusters:23",
+        "Dodd2023:original_clusters:25",
+        "Dodd2023:original_clusters:27",
+        "Dodd2023:original_clusters:28",
+        "Dodd2023:original_clusters:29",
+        "Dodd2023:original_clusters:32",
+        "Dodd2023:original_clusters:33",
+        "Dodd2023:original_clusters:43",
+        "Dodd2023:original_clusters:44",
+        "Dodd2023:original_clusters:45",
+        "Dodd2023:original_clusters:46",
+        "Dodd2023:original_clusters:47",
+        "Dodd2023:original_clusters:49",
+        "Dodd2023:original_clusters:50",
+        "Dodd2023:original_clusters:52",
+        "Dodd2023:original_clusters:55",
+        "Dodd2023:original_clusters:56",
+        "Dodd2023:original_clusters:58",
+        "Dodd2023:original_clusters:60",
+        "Dodd2023:original_clusters:62",
+        "Dodd2023:original_clusters:64",
+        "Dodd2023:original_clusters:70",
+        "Dodd2023:original_clusters:71",
+        "Dodd2023:original_clusters:72",
+        "Dodd2023:original_clusters:75",
+        "Dodd2023:original_clusters:76",
+        "Dodd2023:original_clusters:80",
+        "Dodd2023:expanded_clusters:4",
+        "Dodd2023:expanded_clusters:6",
+        "Dodd2023:expanded_clusters:7",
+        "Dodd2023:expanded_clusters:8",
+        "Dodd2023:expanded_clusters:13",
+        "Dodd2023:expanded_clusters:16",
+        "Dodd2023:expanded_clusters:17",
+        "Dodd2023:expanded_clusters:20",
+        "Dodd2023:expanded_clusters:21",
+        "Dodd2023:expanded_clusters:23",
+        "Dodd2023:expanded_clusters:25",
+        "Dodd2023:expanded_clusters:27",
+        "Dodd2023:expanded_clusters:28",
+        "Dodd2023:expanded_clusters:29",
+        "Dodd2023:expanded_clusters:32",
+        "Dodd2023:expanded_clusters:33",
+        "Dodd2023:expanded_clusters:43",
+        "Dodd2023:expanded_clusters:44",
+        "Dodd2023:expanded_clusters:45",
+        "Dodd2023:expanded_clusters:46",
+        "Dodd2023:expanded_clusters:47",
+        "Dodd2023:expanded_clusters:49",
+        "Dodd2023:expanded_clusters:50",
+        "Dodd2023:expanded_clusters:52",
+        "Dodd2023:expanded_clusters:55",
+        "Dodd2023:expanded_clusters:56",
+        "Dodd2023:expanded_clusters:58",
+        "Dodd2023:expanded_clusters:60",
+        "Dodd2023:expanded_clusters:62",
+        "Dodd2023:expanded_clusters:64",
+        "Dodd2023:expanded_clusters:70",
+        "Dodd2023:expanded_clusters:71",
+        "Dodd2023:expanded_clusters:72",
+        "Dodd2023:expanded_clusters:75",
+        "Dodd2023:expanded_clusters:76",
+        "Dodd2023:expanded_clusters:80",
+        "Dodd2023:original_hierarchy:0",
+        "Dodd2023:hierarchy_from_expanded_clusters:0",
+        "Dodd2023:expanded_higher_level_groups:0"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 0。原始成员 2872 颗，组成 Cluster 为 4, 6, 7, 8, 13, 16, 17, 20, 21, 23, 25, 27, 28, 29, 32, 33, 43, 44, 45, 46, 47, 49, 50, 52, 55, 56, 58, 60, 62, 64, 70, 71, 72, 75, 76, 80。"
+    },
+    {
+      "substructure": "L-RL3",
+      "group_keys": [
+        "Dodd2023:original_clusters:0",
+        "Dodd2023:original_clusters:1",
+        "Dodd2023:original_clusters:11",
+        "Dodd2023:expanded_clusters:0",
+        "Dodd2023:expanded_clusters:1",
+        "Dodd2023:expanded_clusters:11",
+        "Dodd2023:original_hierarchy:1",
+        "Dodd2023:hierarchy_from_expanded_clusters:1",
+        "Dodd2023:expanded_higher_level_groups:1"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 1。原始成员 1958 颗，组成 Cluster 为 0, 1, 11。"
+    },
+    {
+      "substructure": "Hot Thick Disk",
+      "group_keys": [
+        "Dodd2023:original_clusters:5",
+        "Dodd2023:original_clusters:9",
+        "Dodd2023:original_clusters:10",
+        "Dodd2023:original_clusters:14",
+        "Dodd2023:original_clusters:15",
+        "Dodd2023:original_clusters:19",
+        "Dodd2023:original_clusters:22",
+        "Dodd2023:original_clusters:24",
+        "Dodd2023:original_clusters:26",
+        "Dodd2023:original_clusters:61",
+        "Dodd2023:original_clusters:68",
+        "Dodd2023:original_clusters:81",
+        "Dodd2023:original_clusters:84",
+        "Dodd2023:expanded_clusters:5",
+        "Dodd2023:expanded_clusters:9",
+        "Dodd2023:expanded_clusters:10",
+        "Dodd2023:expanded_clusters:14",
+        "Dodd2023:expanded_clusters:15",
+        "Dodd2023:expanded_clusters:19",
+        "Dodd2023:expanded_clusters:22",
+        "Dodd2023:expanded_clusters:24",
+        "Dodd2023:expanded_clusters:26",
+        "Dodd2023:expanded_clusters:61",
+        "Dodd2023:expanded_clusters:68",
+        "Dodd2023:expanded_clusters:81",
+        "Dodd2023:expanded_clusters:84",
+        "Dodd2023:original_hierarchy:2",
+        "Dodd2023:hierarchy_from_expanded_clusters:2",
+        "Dodd2023:expanded_higher_level_groups:2"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 2。原始成员 1450 颗，组成 Cluster 为 5, 9, 10, 14, 15, 19, 22, 24, 26, 61, 68, 81, 84。"
+    },
+    {
+      "substructure": "Thamnos 1+2",
+      "group_keys": [
+        "Dodd2023:original_clusters:2",
+        "Dodd2023:original_clusters:35",
+        "Dodd2023:original_clusters:41",
+        "Dodd2023:original_clusters:42",
+        "Dodd2023:original_clusters:53",
+        "Dodd2023:original_clusters:54",
+        "Dodd2023:original_clusters:57",
+        "Dodd2023:original_clusters:88",
+        "Dodd2023:expanded_clusters:2",
+        "Dodd2023:expanded_clusters:35",
+        "Dodd2023:expanded_clusters:41",
+        "Dodd2023:expanded_clusters:42",
+        "Dodd2023:expanded_clusters:53",
+        "Dodd2023:expanded_clusters:54",
+        "Dodd2023:expanded_clusters:57",
+        "Dodd2023:expanded_clusters:88",
+        "Dodd2023:original_hierarchy:3",
+        "Dodd2023:hierarchy_from_expanded_clusters:3",
+        "Dodd2023:expanded_higher_level_groups:3"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 3。原始成员 851 颗，组成 Cluster 为 2, 35, 41, 42, 53, 54, 57, 88。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Dodd2023:original_clusters:3",
+        "Dodd2023:original_clusters:79",
+        "Dodd2023:expanded_clusters:3",
+        "Dodd2023:expanded_clusters:79",
+        "Dodd2023:original_hierarchy:4",
+        "Dodd2023:hierarchy_from_expanded_clusters:4",
+        "Dodd2023:expanded_higher_level_groups:4"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 4。原始成员 319 颗，组成 Cluster 为 3, 79。"
+    },
+    {
+      "substructure": "Sequoia",
+      "group_keys": [
+        "Dodd2023:original_clusters:12",
+        "Dodd2023:original_clusters:37",
+        "Dodd2023:expanded_clusters:12",
+        "Dodd2023:expanded_clusters:37",
+        "Dodd2023:original_hierarchy:5",
+        "Dodd2023:hierarchy_from_expanded_clusters:5",
+        "Dodd2023:expanded_higher_level_groups:5"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 5。原始成员 247 颗，组成 Cluster 为 12, 37。"
+    },
+    {
+      "substructure": "ED-1",
+      "group_keys": [
+        "Dodd2023:original_clusters:30",
+        "Dodd2023:original_clusters:36",
+        "Dodd2023:original_clusters:39",
+        "Dodd2023:original_clusters:65",
+        "Dodd2023:expanded_clusters:30",
+        "Dodd2023:expanded_clusters:36",
+        "Dodd2023:expanded_clusters:39",
+        "Dodd2023:expanded_clusters:65",
+        "Dodd2023:original_hierarchy:6",
+        "Dodd2023:hierarchy_from_expanded_clusters:6",
+        "Dodd2023:expanded_higher_level_groups:6"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 6。原始成员 246 颗，组成 Cluster 为 30, 36, 39, 65。"
+    },
+    {
+      "substructure": "L-RL64",
+      "group_keys": [
+        "Dodd2023:original_clusters:40",
+        "Dodd2023:expanded_clusters:40",
+        "Dodd2023:original_hierarchy:11",
+        "Dodd2023:hierarchy_from_expanded_clusters:11",
+        "Dodd2023:expanded_higher_level_groups:11"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 11。原始成员 59 颗，组成 Cluster 为 40。"
+    },
+    {
+      "substructure": "ED-2",
+      "group_keys": [
+        "Dodd2023:original_clusters:63",
+        "Dodd2023:expanded_clusters:63",
+        "Dodd2023:original_hierarchy:15",
+        "Dodd2023:hierarchy_from_expanded_clusters:15",
+        "Dodd2023:expanded_higher_level_groups:15"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://doi.org/10.1051/0004-6361/202554252"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 15。原始成员 32 颗，组成 Cluster 为 63。原文 Gaia DR3 交叉核对锚点为 4245522468554091904。"
+    },
+    {
+      "substructure": "ED-4",
+      "group_keys": [
+        "Dodd2023:original_clusters:69",
+        "Dodd2023:expanded_clusters:69",
+        "Dodd2023:original_hierarchy:17",
+        "Dodd2023:hierarchy_from_expanded_clusters:17",
+        "Dodd2023:expanded_higher_level_groups:17"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://doi.org/10.1051/0004-6361/202554252"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 17。原始成员 29 颗，组成 Cluster 为 69。原文 Gaia DR3 交叉核对锚点为 2436947439975372672。"
+    },
+    {
+      "substructure": "M4 (NGC 6121)",
+      "group_keys": [
+        "Dodd2023:original_clusters:78",
+        "Dodd2023:expanded_clusters:78",
+        "Dodd2023:original_hierarchy:22",
+        "Dodd2023:hierarchy_from_expanded_clusters:22",
+        "Dodd2023:expanded_higher_level_groups:22"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 22。原始成员 21 颗，组成 Cluster 为 78。对应 §4.2 标识的最低能量团块，天球位置集中在 M4 附近。"
+    },
+    {
+      "substructure": "ED-3",
+      "group_keys": [
+        "Dodd2023:original_clusters:83",
+        "Dodd2023:expanded_clusters:83",
+        "Dodd2023:original_hierarchy:23",
+        "Dodd2023:hierarchy_from_expanded_clusters:23",
+        "Dodd2023:expanded_higher_level_groups:23"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://doi.org/10.1051/0004-6361/202554252"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 23。原始成员 16 颗，组成 Cluster 为 83。原文 Gaia DR3 交叉核对锚点为 2449962874510227328。"
+    },
+    {
+      "substructure": "Typhon（论文报告重叠）",
+      "group_keys": [
+        "Dodd2023:original_clusters:87",
+        "Dodd2023:expanded_clusters:87",
+        "Dodd2023:original_hierarchy:24",
+        "Dodd2023:hierarchy_from_expanded_clusters:24",
+        "Dodd2023:expanded_higher_level_groups:24"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://pure.rug.nl/ws/portalfiles/portal/594074277/Tenachi_2022_ApJL_935_L22.pdf#page=4"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 24。原始成员 12 颗，组成 Cluster 为 87。原文 Gaia DR3 交叉核对锚点为 3939346894405032576。"
+    },
+    {
+      "substructure": "ED-5",
+      "group_keys": [
+        "Dodd2023:original_clusters:85",
+        "Dodd2023:expanded_clusters:85",
+        "Dodd2023:original_hierarchy:26",
+        "Dodd2023:hierarchy_from_expanded_clusters:26",
+        "Dodd2023:expanded_higher_level_groups:26"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://doi.org/10.1051/0004-6361/202554252"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 26。原始成员 12 颗，组成 Cluster 为 85。原文 Gaia DR3 交叉核对锚点为 2653208801494625792。"
+    },
+    {
+      "substructure": "ED-6",
+      "group_keys": [
+        "Dodd2023:original_clusters:89",
+        "Dodd2023:expanded_clusters:89",
+        "Dodd2023:original_hierarchy:28",
+        "Dodd2023:hierarchy_from_expanded_clusters:28",
+        "Dodd2023:expanded_higher_level_groups:28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202244546",
+        "https://doi.org/10.1051/0004-6361/202554252"
+      ],
+      "evidence": "Dodd2023 §4、图 2–3 与 CDS 原始成员表中的 Group 28。原始成员 10 颗，组成 Cluster 为 89。原文 Gaia DR3 交叉核对锚点为 2503491051919554304。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Gudin2021:main:CDTG-1",
+        "Gudin2021:main:CDTG-7",
+        "Gudin2021:main:CDTG-9",
+        "Gudin2021:main:CDTG-10",
+        "Gudin2021:main:CDTG-12",
+        "Gudin2021:main:CDTG-13",
+        "Gudin2021:main:CDTG-17",
+        "Gudin2021:main:CDTG-19",
+        "Gudin2021:main:CDTG-20",
+        "Gudin2021:main:CDTG-21",
+        "Gudin2021:main:CDTG-22"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "正式版 Table 8 首部 Galactic substructure 对应的 CDTG 编号。Sequoia 和 Thamnos 的原文脚注 a 明确为暂定。"
+    },
+    {
+      "substructure": "Sequoia（暂定）",
+      "group_keys": [
+        "Gudin2021:main:CDTG-26",
+        "Gudin2021:main:CDTG-30"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "正式版 Table 8 首部 Galactic substructure 对应的 CDTG 编号。Sequoia 和 Thamnos 的原文脚注 a 明确为暂定。"
+    },
+    {
+      "substructure": "Thamnos（暂定）",
+      "group_keys": [
+        "Gudin2021:main:CDTG-2",
+        "Gudin2021:main:CDTG-27"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "正式版 Table 8 首部 Galactic substructure 对应的 CDTG 编号。Sequoia 和 Thamnos 的原文脚注 a 明确为暂定。"
+    },
+    {
+      "substructure": "MWTD",
+      "group_keys": [
+        "Gudin2021:main:CDTG-3",
+        "Gudin2021:main:CDTG-5",
+        "Gudin2021:main:CDTG-8"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "正式版 Table 8 首部 Galactic substructure 对应的 CDTG 编号。Sequoia 和 Thamnos 的原文脚注 a 明确为暂定。"
+    },
+    {
+      "substructure": "Helmi Streams（成员重叠）",
+      "group_keys": [
+        "Gudin2021:main:CDTG-15"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "§6.1 和 Table 8 脚注 c。CDTG-15 有三颗星与 Limberg 的 Helmi DTG-3 重叠，其中一颗也在 Yuan 的 Helmi DTG-3。"
+    },
+    {
+      "substructure": "Gaia Sausage（单星重叠）",
+      "group_keys": [
+        "Gudin2021:main:CDTG-28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abd7ed"
+      ],
+      "evidence": "Table 8 脚注 d。该对应来自一颗星与 Yuan DTG-46 重叠，适用于交集证据。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Hattori2023:main:3",
+        "Hattori2023:main:5"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acb93b"
+      ],
+      "evidence": "§7.3 逐组列出的 Table 1 DTC 编号。原文依据轨道作用量与已知结构的邻近关系，DTC-17 也有 Indus 关联星证据。"
+    },
+    {
+      "substructure": "Arjuna/Sequoia/I’itoi",
+      "group_keys": [
+        "Hattori2023:main:11"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acb93b"
+      ],
+      "evidence": "§7.3 逐组列出的 Table 1 DTC 编号。原文依据轨道作用量与已知结构的邻近关系，DTC-17 也有 Indus 关联星证据。"
+    },
+    {
+      "substructure": "LMS-1/Wukong",
+      "group_keys": [
+        "Hattori2023:main:12",
+        "Hattori2023:main:17",
+        "Hattori2023:main:28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acb93b"
+      ],
+      "evidence": "§7.3 逐组列出的 Table 1 DTC 编号。原文依据轨道作用量与已知结构的邻近关系，DTC-17 也有 Indus 关联星证据。"
+    },
+    {
+      "substructure": "Pontus",
+      "group_keys": [
+        "Hattori2023:main:2",
+        "Hattori2023:main:13",
+        "Hattori2023:main:15"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acb93b"
+      ],
+      "evidence": "§7.3 逐组列出的 Table 1 DTC 编号。原文依据轨道作用量与已知结构的邻近关系，DTC-17 也有 Indus 关联星证据。"
+    },
+    {
+      "substructure": "Hot Thick Disk（A）",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:15",
+        "Lovdal2022:original_single_linkage:16",
+        "Lovdal2022:original_single_linkage:46",
+        "Lovdal2022:original_single_linkage:31",
+        "Lovdal2022:original_single_linkage:32",
+        "Lovdal2022:original_single_linkage:30",
+        "Lovdal2022:original_single_linkage:42",
+        "Lovdal2022:original_single_linkage:18",
+        "Lovdal2022:original_single_linkage:33",
+        "Lovdal2022:original_single_linkage:34",
+        "Lovdal2022:mahalanobis_dcut_2p13:15",
+        "Lovdal2022:mahalanobis_dcut_2p13:16",
+        "Lovdal2022:mahalanobis_dcut_2p13:46",
+        "Lovdal2022:mahalanobis_dcut_2p13:31",
+        "Lovdal2022:mahalanobis_dcut_2p13:32",
+        "Lovdal2022:mahalanobis_dcut_2p13:30",
+        "Lovdal2022:mahalanobis_dcut_2p13:42",
+        "Lovdal2022:mahalanobis_dcut_2p13:18",
+        "Lovdal2022:mahalanobis_dcut_2p13:33",
+        "Lovdal2022:mahalanobis_dcut_2p13:34"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.1 对 Fig. 10 的 A 支重审后明确合并的 10 个原始簇。"
+    },
+    {
+      "substructure": "Hot Thick Disk 区域（独立团块）",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:12",
+        "Lovdal2022:original_single_linkage:38",
+        "Lovdal2022:mahalanobis_dcut_2p13:12",
+        "Lovdal2022:mahalanobis_dcut_2p13:38"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.1、§5.1 与图 B.11–B.12 将这两个簇与 A 单独比较。"
+    },
+    {
+      "substructure": "L-RL3（Dodd2023 对照）",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:3",
+        "Lovdal2022:mahalanobis_dcut_2p13:3"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405",
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Paper II §4.7 的独立 Cluster 3。Dodd2023 §4.1 的 L-RL3 与该簇相似。"
+    },
+    {
+      "substructure": "Thamnos 1",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:37",
+        "Lovdal2022:mahalanobis_dcut_2p13:37"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.2 和图 B.5 明确对应 B1 与 Cluster 37。"
+    },
+    {
+      "substructure": "Thamnos 2",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:8",
+        "Lovdal2022:original_single_linkage:11",
+        "Lovdal2022:mahalanobis_dcut_2p13:8",
+        "Lovdal2022:mahalanobis_dcut_2p13:11"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.2 和图 B.6 明确对应 B2 与 Cluster 8、11。"
+    },
+    {
+      "substructure": "Gaia-Enceladus",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:56",
+        "Lovdal2022:original_single_linkage:59",
+        "Lovdal2022:original_single_linkage:10",
+        "Lovdal2022:original_single_linkage:7",
+        "Lovdal2022:original_single_linkage:13",
+        "Lovdal2022:original_single_linkage:20",
+        "Lovdal2022:original_single_linkage:19",
+        "Lovdal2022:original_single_linkage:43",
+        "Lovdal2022:original_single_linkage:57",
+        "Lovdal2022:original_single_linkage:58",
+        "Lovdal2022:original_single_linkage:54",
+        "Lovdal2022:original_single_linkage:50",
+        "Lovdal2022:original_single_linkage:53",
+        "Lovdal2022:original_single_linkage:47",
+        "Lovdal2022:original_single_linkage:44",
+        "Lovdal2022:original_single_linkage:51",
+        "Lovdal2022:original_single_linkage:39",
+        "Lovdal2022:original_single_linkage:35",
+        "Lovdal2022:original_single_linkage:9",
+        "Lovdal2022:original_single_linkage:24",
+        "Lovdal2022:original_single_linkage:5",
+        "Lovdal2022:original_single_linkage:23",
+        "Lovdal2022:original_single_linkage:36",
+        "Lovdal2022:original_single_linkage:21",
+        "Lovdal2022:original_single_linkage:17",
+        "Lovdal2022:original_single_linkage:48",
+        "Lovdal2022:original_single_linkage:45",
+        "Lovdal2022:original_single_linkage:25",
+        "Lovdal2022:original_single_linkage:29",
+        "Lovdal2022:original_single_linkage:41",
+        "Lovdal2022:original_single_linkage:49",
+        "Lovdal2022:original_single_linkage:55",
+        "Lovdal2022:original_single_linkage:27",
+        "Lovdal2022:original_single_linkage:22",
+        "Lovdal2022:original_single_linkage:26",
+        "Lovdal2022:original_single_linkage:14",
+        "Lovdal2022:original_single_linkage:52",
+        "Lovdal2022:mahalanobis_dcut_2p13:56",
+        "Lovdal2022:mahalanobis_dcut_2p13:59",
+        "Lovdal2022:mahalanobis_dcut_2p13:10",
+        "Lovdal2022:mahalanobis_dcut_2p13:7",
+        "Lovdal2022:mahalanobis_dcut_2p13:13",
+        "Lovdal2022:mahalanobis_dcut_2p13:20",
+        "Lovdal2022:mahalanobis_dcut_2p13:19",
+        "Lovdal2022:mahalanobis_dcut_2p13:43",
+        "Lovdal2022:mahalanobis_dcut_2p13:57",
+        "Lovdal2022:mahalanobis_dcut_2p13:58",
+        "Lovdal2022:mahalanobis_dcut_2p13:54",
+        "Lovdal2022:mahalanobis_dcut_2p13:50",
+        "Lovdal2022:mahalanobis_dcut_2p13:53",
+        "Lovdal2022:mahalanobis_dcut_2p13:47",
+        "Lovdal2022:mahalanobis_dcut_2p13:44",
+        "Lovdal2022:mahalanobis_dcut_2p13:51",
+        "Lovdal2022:mahalanobis_dcut_2p13:39",
+        "Lovdal2022:mahalanobis_dcut_2p13:35",
+        "Lovdal2022:mahalanobis_dcut_2p13:9",
+        "Lovdal2022:mahalanobis_dcut_2p13:24",
+        "Lovdal2022:mahalanobis_dcut_2p13:5",
+        "Lovdal2022:mahalanobis_dcut_2p13:23",
+        "Lovdal2022:mahalanobis_dcut_2p13:36",
+        "Lovdal2022:mahalanobis_dcut_2p13:21",
+        "Lovdal2022:mahalanobis_dcut_2p13:17",
+        "Lovdal2022:mahalanobis_dcut_2p13:48",
+        "Lovdal2022:mahalanobis_dcut_2p13:45",
+        "Lovdal2022:mahalanobis_dcut_2p13:25",
+        "Lovdal2022:mahalanobis_dcut_2p13:29",
+        "Lovdal2022:mahalanobis_dcut_2p13:41",
+        "Lovdal2022:mahalanobis_dcut_2p13:49",
+        "Lovdal2022:mahalanobis_dcut_2p13:55",
+        "Lovdal2022:mahalanobis_dcut_2p13:27",
+        "Lovdal2022:mahalanobis_dcut_2p13:22",
+        "Lovdal2022:mahalanobis_dcut_2p13:26",
+        "Lovdal2022:mahalanobis_dcut_2p13:14",
+        "Lovdal2022:mahalanobis_dcut_2p13:52"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.3 和 Table 13。C1–C5 加 Cluster 14、52 组成 37 个簇的 GE，Cluster 6 单列。"
+    },
+    {
+      "substructure": "Pontus（运动积分空间重叠）",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:6",
+        "Lovdal2022:mahalanobis_dcut_2p13:6"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.3 脚注 13 比较 Cluster 6 和后来发表的 Pontus，原文将其作为独立簇分析。"
+    },
+    {
+      "substructure": "Sequoia",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:63",
+        "Lovdal2022:mahalanobis_dcut_2p13:63"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.4 和图 B.3 在原 D 支 62、63、64 中将 Cluster 63 对应已知 Sequoia。"
+    },
+    {
+      "substructure": "Sequoia（候选子流）",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:62",
+        "Lovdal2022:mahalanobis_dcut_2p13:62"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper II §4.4 讨论 Cluster 62 可能是 Sequoia 子流，并作为独立簇报告。"
+    },
+    {
+      "substructure": "L-RL64",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:64",
+        "Lovdal2022:mahalanobis_dcut_2p13:64"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405",
+        "https://doi.org/10.1051/0004-6361/202244546"
+      ],
+      "evidence": "Paper II §4.4 和图 B.2 将 Cluster 64 从 Sequoia 分开。Dodd2023 §4.2 将其对照为 L-RL64。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Lovdal2022:original_single_linkage:60",
+        "Lovdal2022:original_single_linkage:61",
+        "Lovdal2022:mahalanobis_dcut_2p13:60",
+        "Lovdal2022:mahalanobis_dcut_2p13:61"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202243060",
+        "https://arxiv.org/abs/2201.02405"
+      ],
+      "evidence": "Paper I §5.1 与 Paper II §3、图 B.1 对应 E 支的 Cluster 60、61。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "CabreraGarcia2024:arxiv_2307.09572_v1:DTG-1"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1093/mnras/stad3674"
+      ],
+      "evidence": "正式版 Tables 3、6 对照。项目登记的前十个 DTG 的成员数与正式版节选相同，仅 DTG-1 有已收录逐星节选。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "CabreraGarcia2024:arxiv_2307.09572_v1:DTG-2",
+        "CabreraGarcia2024:arxiv_2307.09572_v1:DTG-3",
+        "CabreraGarcia2024:arxiv_2307.09572_v1:DTG-8"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1093/mnras/stad3674"
+      ],
+      "evidence": "正式版 Tables 3、6 对照。项目登记的前十个 DTG 的成员数与正式版节选相同，仅 DTG-1 有已收录逐星节选。"
+    },
+    {
+      "substructure": "GSE / Pal 5（球状星团关联）",
+      "group_keys": [
+        "CabreraGarcia2024:arxiv_2307.09572_v1:DTG-9"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1093/mnras/stad3674"
+      ],
+      "evidence": "正式版 Tables 3、6 对照。项目登记的前十个 DTG 的成员数与正式版节选相同，仅 DTG-1 有已收录逐星节选。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Shank2022_ApJ926:main:3",
+        "Shank2022_ApJ926:main:5",
+        "Shank2022_ApJ926:main:7",
+        "Shank2022_ApJ926:main:8",
+        "Shank2022_ApJ926:main:10",
+        "Shank2022_ApJ926:main:16",
+        "Shank2022_ApJ926:main:17",
+        "Shank2022_ApJ926:main:18",
+        "Shank2022_ApJ926:main:21",
+        "Shank2022_ApJ926:main:22",
+        "Shank2022_ApJ926:main:27",
+        "Shank2022_ApJ926:main:29",
+        "Shank2022_ApJ926:main:36",
+        "Shank2022_ApJ926:main:41",
+        "Shank2022_ApJ926:main:42",
+        "Shank2022_ApJ926:main:43"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / Ryu 879 (RLGC 2)（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:11",
+        "Shank2022_ApJ926:main:28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 6284（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:33"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / UKS 1（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:46"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "MWTD",
+      "group_keys": [
+        "Shank2022_ApJ926:main:2",
+        "Shank2022_ApJ926:main:12",
+        "Shank2022_ApJ926:main:14",
+        "Shank2022_ApJ926:main:15",
+        "Shank2022_ApJ926:main:19",
+        "Shank2022_ApJ926:main:20",
+        "Shank2022_ApJ926:main:24",
+        "Shank2022_ApJ926:main:25",
+        "Shank2022_ApJ926:main:40",
+        "Shank2022_ApJ926:main:44",
+        "Shank2022_ApJ926:main:45",
+        "Shank2022_ApJ926:main:49"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Thamnos",
+      "group_keys": [
+        "Shank2022_ApJ926:main:26",
+        "Shank2022_ApJ926:main:51"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Shank2022_ApJ926:main:52"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Splashed Disk",
+      "group_keys": [
+        "Shank2022_ApJ926:main:31"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Ryu 879 (RLGC 2)（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:34"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 5139 (oCen)（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:35",
+        "Shank2022_ApJ926:main:50"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 6397（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJ926:main:9"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ac409a"
+      ],
+      "evidence": "正式版 Table 5 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 4833（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:7"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Shank2022_ApJS261:main:8",
+        "Shank2022_ApJS261:main:17",
+        "Shank2022_ApJS261:main:20",
+        "Shank2022_ApJS261:main:24",
+        "Shank2022_ApJS261:main:26",
+        "Shank2022_ApJS261:main:27",
+        "Shank2022_ApJS261:main:28",
+        "Shank2022_ApJS261:main:30",
+        "Shank2022_ApJS261:main:44",
+        "Shank2022_ApJS261:main:45",
+        "Shank2022_ApJS261:main:46",
+        "Shank2022_ApJS261:main:50",
+        "Shank2022_ApJS261:main:56",
+        "Shank2022_ApJS261:main:69",
+        "Shank2022_ApJS261:main:70",
+        "Shank2022_ApJS261:main:71",
+        "Shank2022_ApJS261:main:75",
+        "Shank2022_ApJS261:main:76",
+        "Shank2022_ApJS261:main:78",
+        "Shank2022_ApJS261:main:79",
+        "Shank2022_ApJS261:main:80",
+        "Shank2022_ApJS261:main:92",
+        "Shank2022_ApJS261:main:95",
+        "Shank2022_ApJS261:main:96",
+        "Shank2022_ApJS261:main:97",
+        "Shank2022_ApJS261:main:98",
+        "Shank2022_ApJS261:main:100",
+        "Shank2022_ApJS261:main:111",
+        "Shank2022_ApJS261:main:112",
+        "Shank2022_ApJS261:main:113",
+        "Shank2022_ApJS261:main:114",
+        "Shank2022_ApJS261:main:115",
+        "Shank2022_ApJS261:main:116",
+        "Shank2022_ApJS261:main:133",
+        "Shank2022_ApJS261:main:134",
+        "Shank2022_ApJS261:main:135",
+        "Shank2022_ApJS261:main:136",
+        "Shank2022_ApJS261:main:137",
+        "Shank2022_ApJS261:main:142",
+        "Shank2022_ApJS261:main:146",
+        "Shank2022_ApJS261:main:156",
+        "Shank2022_ApJS261:main:164",
+        "Shank2022_ApJS261:main:166",
+        "Shank2022_ApJS261:main:167",
+        "Shank2022_ApJS261:main:168",
+        "Shank2022_ApJS261:main:169"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / Ryu 879 (RLGC 2)（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:12",
+        "Shank2022_ApJS261:main:57",
+        "Shank2022_ApJS261:main:58"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 5139 (omegaCen)（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:18"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / IC 1257（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:66"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 6284（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:141"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "MWTD",
+      "group_keys": [
+        "Shank2022_ApJS261:main:14",
+        "Shank2022_ApJS261:main:22",
+        "Shank2022_ApJS261:main:29",
+        "Shank2022_ApJS261:main:37",
+        "Shank2022_ApJS261:main:43",
+        "Shank2022_ApJS261:main:65",
+        "Shank2022_ApJS261:main:90",
+        "Shank2022_ApJS261:main:106",
+        "Shank2022_ApJS261:main:107",
+        "Shank2022_ApJS261:main:110",
+        "Shank2022_ApJS261:main:132"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Thamnos",
+      "group_keys": [
+        "Shank2022_ApJS261:main:47",
+        "Shank2022_ApJS261:main:102",
+        "Shank2022_ApJS261:main:138",
+        "Shank2022_ApJS261:main:170"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Thamnos / NGC 6356（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:52"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Splashed Disk",
+      "group_keys": [
+        "Shank2022_ApJS261:main:5",
+        "Shank2022_ApJS261:main:15",
+        "Shank2022_ApJS261:main:86"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Shank2022_ApJS261:main:42"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "LMS-1",
+      "group_keys": [
+        "Shank2022_ApJS261:main:67"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 6397（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:55"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 6752（球状星团关联）",
+      "group_keys": [
+        "Shank2022_ApJS261:main:33"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4365/ac680c"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 4833（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:2"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Shank2023:main:4",
+        "Shank2023:main:5",
+        "Shank2023:main:12",
+        "Shank2023:main:19",
+        "Shank2023:main:21",
+        "Shank2023:main:24",
+        "Shank2023:main:32",
+        "Shank2023:main:33",
+        "Shank2023:main:34"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / Ryu 879 (RLGC 2)（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:8",
+        "Shank2023:main:20"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / NGC 5986（球状星团关联） / NGC 6293（球状星团关联） / NGC 6402 (M14)（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:11"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE / IC 1257（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:15"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Splashed Disk",
+      "group_keys": [
+        "Shank2023:main:6",
+        "Shank2023:main:9",
+        "Shank2023:main:23"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Shank2023:main:17"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "LMS-1",
+      "group_keys": [
+        "Shank2023:main:25"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "MWTD",
+      "group_keys": [
+        "Shank2023:main:7"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Thamnos",
+      "group_keys": [
+        "Shank2023:main:22"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 362（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "NGC 6397（球状星团关联）",
+      "group_keys": [
+        "Shank2023:main:36"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/aca322"
+      ],
+      "evidence": "正式版 Table 6 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Zepeda2023:main:4",
+        "Zepeda2023:main:5",
+        "Zepeda2023:main:7",
+        "Zepeda2023:main:8",
+        "Zepeda2023:main:11",
+        "Zepeda2023:main:16",
+        "Zepeda2023:main:17",
+        "Zepeda2023:main:20",
+        "Zepeda2023:main:25",
+        "Zepeda2023:main:28",
+        "Zepeda2023:main:29",
+        "Zepeda2023:main:30",
+        "Zepeda2023:main:31",
+        "Zepeda2023:main:33",
+        "Zepeda2023:main:34",
+        "Zepeda2023:main:35",
+        "Zepeda2023:main:36",
+        "Zepeda2023:main:39"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "LMS-1",
+      "group_keys": [
+        "Zepeda2023:main:9",
+        "Zepeda2023:main:15"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Thamnos",
+      "group_keys": [
+        "Zepeda2023:main:6",
+        "Zepeda2023:main:21"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "I'itoi",
+      "group_keys": [
+        "Zepeda2023:main:3"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "MWTD",
+      "group_keys": [
+        "Zepeda2023:main:38"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Splashed Disk",
+      "group_keys": [
+        "Zepeda2023:main:22"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/acbbcc"
+      ],
+      "evidence": "正式版 Table 7 的 MW Substructure 或 Globular Clusters 项，与主分组编号逐项对应。既有 Assoc 文本见原始团块备注。"
+    },
+    {
+      "substructure": "Sequoia",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:1"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:3"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "Rg5",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:6"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:24"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:28"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "GSE",
+      "group_keys": [
+        "Limberg2021:external_chemical_associations:30"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/abcb87"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–3 的 DTG 编号，保留其外部样本性质。"
+    },
+    {
+      "substructure": "Helmi Streams",
+      "group_keys": [
+        "Yuan2020:external_chemical_associations:DTG-3"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ab6ef7"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–2 的 DTG 编号。归属按对应 DTG 的原文结构名称登记。"
+    },
+    {
+      "substructure": "Gaia Sausage",
+      "group_keys": [
+        "Yuan2020:external_chemical_associations:DTG-13",
+        "Yuan2020:external_chemical_associations:DTG-18",
+        "Yuan2020:external_chemical_associations:DTG-38",
+        "Yuan2020:external_chemical_associations:DTG-41"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ab6ef7"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–2 的 DTG 编号。归属按对应 DTG 的原文结构名称登记。"
+    },
+    {
+      "substructure": "Sequoia",
+      "group_keys": [
+        "Yuan2020:external_chemical_associations:DTG-5"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ab6ef7"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–2 的 DTG 编号。归属按对应 DTG 的原文结构名称登记。"
+    },
+    {
+      "substructure": "Rg5",
+      "group_keys": [
+        "Yuan2020:external_chemical_associations:DTG-10",
+        "Yuan2020:external_chemical_associations:DTG-53"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ab6ef7"
+      ],
+      "evidence": "Table 4 的外部化学关联沿用 Tables 1–2 的 DTG 编号。归属按对应 DTG 的原文结构名称登记。"
+    },
+    {
+      "substructure": "ω Centauri（可能的碎片）",
+      "group_keys": [
+        "Myeong2018:main:Rg1",
+        "Myeong2018:main:Rg4",
+        "Myeong2018:main:Rg6"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1093/mnras/sty1403"
+      ],
+      "evidence": "§3.2 与结论将这些列为动力学上较强的候选。"
+    },
+    {
+      "substructure": "ω Centauri（较弱候选）",
+      "group_keys": [
+        "Myeong2018:main:Rg3",
+        "Myeong2018:main:Rg7"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1093/mnras/sty1403"
+      ],
+      "evidence": "§3.2 与结论因目前轨道倾角对两组给出较弱的动力学支持。"
+    },
+    {
+      "substructure": "Splash",
+      "group_keys": [
+        "Kushniruk2026:published_structure_flags:Splash"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202451201"
+      ],
+      "evidence": "CDS J/A+A/709/A69 的公开分类标志直接以宏观结构命名。"
+    },
+    {
+      "substructure": "Gaia-Sausage-Enceladus",
+      "group_keys": [
+        "Kushniruk2026:published_structure_flags:GSE"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202451201"
+      ],
+      "evidence": "CDS J/A+A/709/A69 的公开分类标志直接以宏观结构命名。"
+    },
+    {
+      "substructure": "Thamnos 1",
+      "group_keys": [
+        "Kushniruk2026:published_structure_flags:Thamnos1"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202451201"
+      ],
+      "evidence": "CDS J/A+A/709/A69 的公开分类标志直接以宏观结构命名。"
+    },
+    {
+      "substructure": "Thamnos 2",
+      "group_keys": [
+        "Kushniruk2026:published_structure_flags:Thamnos2"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.1051/0004-6361/202451201"
+      ],
+      "evidence": "CDS J/A+A/709/A69 的公开分类标志直接以宏观结构命名。"
+    },
+    {
+      "substructure": "Thamnos（后续研究关联）",
+      "group_keys": [
+        "Xie2026:HR_followup:Rg8",
+        "Xie2026:HR_followup:Rg9"
+      ],
+      "reference_urls": [
+        "https://doi.org/10.3847/1538-4357/ae39c8"
+      ],
+      "evidence": "§5–6 综合动力学和高分辨率化学结果，将两组作为 Thamnos 样本讨论。保留各自的 Rg8/Rg9 分组和后续观测性质。"
+    }
+  ]
+}

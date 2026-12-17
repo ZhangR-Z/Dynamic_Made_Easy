@@ -1,0 +1,415 @@
+{
+  "old_criteria": [
+    {
+      "criterion_id": "gse_li24",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "abs_Lz",
+            "op": "lt",
+            "value": 500
+          },
+          {
+            "field": "Jr",
+            "hi": 2500,
+            "lo": 900,
+            "op": "between"
+          },
+          {
+            "field": "r_apo",
+            "op": "lt",
+            "value": 40
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "gse_horta2023",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "abs_Lz",
+            "op": "lt",
+            "value": 500
+          },
+          {
+            "field": "E",
+            "hi": -110000,
+            "lo": -160000,
+            "op": "between"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "gse_eccentricity",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "field": "ecc",
+        "op": "gt",
+        "value": 0.7
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "sequoia_li24_k19",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "eta",
+            "hi": -0.4,
+            "lo": -0.65,
+            "op": "between"
+          },
+          {
+            "field": "E",
+            "hi": -100000,
+            "lo": -135000,
+            "op": "between"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "sequoia_horta2023_n20",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "eta",
+            "op": "lt",
+            "value": -0.15
+          },
+          {
+            "field": "Lz",
+            "op": "lt",
+            "value": -700
+          },
+          {
+            "field": "E",
+            "op": "gt",
+            "value": -160000
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "thamnos_li24",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "eta",
+            "op": "lt",
+            "value": -0.4
+          },
+          {
+            "field": "E",
+            "hi": -160000,
+            "lo": -180000,
+            "op": "between"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "helmi_li24",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "Lz",
+            "hi": 1700,
+            "lo": 750,
+            "op": "between"
+          },
+          {
+            "field": "L_perp",
+            "hi": 3200,
+            "lo": 1600,
+            "op": "between"
+          },
+          {
+            "field": "abs_B_sgr",
+            "op": "gt",
+            "value": 10
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "wukong_horta2023",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "Lz",
+            "hi": 1000,
+            "lo": 200,
+            "op": "between"
+          },
+          {
+            "field": "E",
+            "hi": -120000,
+            "lo": -170000,
+            "op": "between"
+          },
+          {
+            "field": "ecc",
+            "hi": 0.7,
+            "lo": 0.4,
+            "op": "between"
+          },
+          {
+            "field": "abs_z",
+            "op": "gt",
+            "value": 3
+          },
+          {
+            "field": "FeH",
+            "op": "lt",
+            "value": -1.45
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": [
+        "FeH"
+      ]
+    },
+    {
+      "criterion_id": "wukong_limberg2024",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "Lz_limberg",
+            "hi": 0,
+            "lo": -1000,
+            "op": "between"
+          },
+          {
+            "field": "E",
+            "op": "lt",
+            "value": -115000
+          },
+          {
+            "field": "Ly_limberg",
+            "op": "gt",
+            "value": -2000
+          },
+          {
+            "field": "action_ratio",
+            "op": "gt",
+            "value": 0.3
+          },
+          {
+            "field": "inclination_limberg",
+            "hi": 120,
+            "lo": 90,
+            "op": "between"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "pontus_li24",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "E",
+            "hi": -156000,
+            "lo": -172000,
+            "op": "between"
+          },
+          {
+            "field": "Lz",
+            "hi": 5,
+            "lo": -470,
+            "op": "between"
+          },
+          {
+            "field": "Jr",
+            "hi": 725,
+            "lo": 245,
+            "op": "between"
+          },
+          {
+            "field": "Jz",
+            "hi": 545,
+            "lo": 115,
+            "op": "between"
+          },
+          {
+            "field": "L_perp",
+            "hi": 865,
+            "lo": 390,
+            "op": "between"
+          },
+          {
+            "field": "ecc",
+            "hi": 0.8,
+            "lo": 0.5,
+            "op": "between"
+          },
+          {
+            "field": "r_peri",
+            "hi": 3,
+            "lo": 1,
+            "op": "between"
+          },
+          {
+            "field": "r_apo",
+            "hi": 13,
+            "lo": 8,
+            "op": "between"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "shakti_malhan_rix2024",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "op": "polygon",
+        "vertices": [
+          [
+            1400,
+            -1.66
+          ],
+          [
+            800,
+            -1.66
+          ],
+          [
+            600,
+            -1.72
+          ],
+          [
+            1200,
+            -1.72
+          ]
+        ],
+        "x": "Lz",
+        "y": "E5"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "shiva_malhan_rix2024",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "op": "polygon",
+        "vertices": [
+          [
+            800,
+            -1.82
+          ],
+          [
+            200,
+            -1.82
+          ],
+          [
+            -200,
+            -2.0
+          ],
+          [
+            400,
+            -2.0
+          ]
+        ],
+        "x": "Lz",
+        "y": "E5"
+      },
+      "required_chemistry": []
+    },
+    {
+      "criterion_id": "heracles_horta2023",
+      "criterion_version": "1.0.0",
+      "expression": {
+        "args": [
+          {
+            "field": "ecc",
+            "op": "gt",
+            "value": 0.6
+          },
+          {
+            "field": "E",
+            "hi": -200000,
+            "lo": -260000,
+            "op": "between"
+          },
+          {
+            "field": "FeH",
+            "op": "gt",
+            "value": -1.7
+          },
+          {
+            "args": [
+              {
+                "args": [
+                  {
+                    "field": "AlFe",
+                    "op": "lt",
+                    "value": -0.07
+                  },
+                  {
+                    "field": "MgMn",
+                    "op": "ge",
+                    "value": 0.25
+                  }
+                ],
+                "op": "and"
+              },
+              {
+                "args": [
+                  {
+                    "field": "AlFe",
+                    "op": "ge",
+                    "value": -0.07
+                  },
+                  {
+                    "field": "MgMn",
+                    "intercept": 0.5475,
+                    "op": "linear_ge",
+                    "other": "AlFe",
+                    "slope": 4.25
+                  }
+                ],
+                "op": "and"
+              }
+            ],
+            "op": "or"
+          }
+        ],
+        "op": "and"
+      },
+      "required_chemistry": [
+        "FeH",
+        "AlFe",
+        "MgMn"
+      ]
+    }
+  ],
+  "old_logic_hash": "f775b7b20dc1adebb3ce31b714d55874ba20293107a7feb18ba25ba7dfd6f28f"
+}

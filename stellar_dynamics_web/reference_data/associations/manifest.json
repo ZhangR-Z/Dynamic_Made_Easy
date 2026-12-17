@@ -1,0 +1,711 @@
+{
+  "coverage_catalogues": [
+    {
+      "catalogue_id": "Shank2022_ApJ926",
+      "comparison_fields": [
+        "jphi",
+        "jr",
+        "jz"
+      ],
+      "compatibility_enabled": true,
+      "compatibility_note": "文献条件已核实；使用固定参考配置和现存MC观测，不重新抽样。",
+      "coverage": "complete_published_mapping",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 459,
+      "n_enabled_models": 52,
+      "n_reference_models": 52,
+      "name_only_rows": 0,
+      "original_identifier_rows": 459,
+      "reference": "Shank et al. (2022)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Shank2022_ApJS261",
+      "comparison_fields": [
+        "jphi",
+        "jr",
+        "jz"
+      ],
+      "compatibility_enabled": true,
+      "compatibility_note": "文献条件已核实；使用固定参考配置和现存MC观测，不重新抽样。",
+      "coverage": "complete_published_mapping",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 1807,
+      "n_enabled_models": 179,
+      "n_reference_models": 179,
+      "name_only_rows": 0,
+      "original_identifier_rows": 1807,
+      "reference": "Shank et al. (2022)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Gudin2021",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已保存逐星动力学量和群范围；完整太阳参考条件尚未核实，当前不评分。",
+      "coverage": "complete_published_mapping",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 146,
+      "n_enabled_models": 0,
+      "n_reference_models": 30,
+      "name_only_rows": 0,
+      "original_identifier_rows": 0,
+      "reference": "Gudin et al. (2021)",
+      "verified_queried_identifier_rows": 146
+    },
+    {
+      "catalogue_id": "Shank2023",
+      "comparison_fields": [
+        "jphi",
+        "jr",
+        "jz"
+      ],
+      "compatibility_enabled": true,
+      "compatibility_note": "文献条件已核实；使用固定参考配置和现存MC观测，不重新抽样。",
+      "coverage": "complete_multiple_schemes",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 793,
+      "n_enabled_models": 84,
+      "n_reference_models": 84,
+      "name_only_rows": 0,
+      "original_identifier_rows": 793,
+      "reference": "Shank et al. (2023)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Hattori2023",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "公开6D/动作量为聚类所选乐观实现，不能直接当作未条件化的成员分布，当前不评分。",
+      "coverage": "complete_published_mapping",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 161,
+      "n_enabled_models": 0,
+      "n_reference_models": 30,
+      "name_only_rows": 0,
+      "original_identifier_rows": 5,
+      "reference": "Hattori, Okuno & Roederer (2023)",
+      "verified_queried_identifier_rows": 156
+    },
+    {
+      "catalogue_id": "Zepeda2023",
+      "comparison_fields": [
+        "jphi",
+        "jr",
+        "jz"
+      ],
+      "compatibility_enabled": true,
+      "compatibility_note": "采用文献 Tables 5/14/17 的群均值及弥散；逐星重建不一致，已停用；Group II 部分成员计数不一致保留。",
+      "coverage": "complete_multiple_schemes",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 374,
+      "n_enabled_models": 65,
+      "n_reference_models": 65,
+      "name_only_rows": 0,
+      "original_identifier_rows": 374,
+      "reference": "Zepeda et al. (2023)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Lovdal2022",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已保存原始E/Lperp/Lz成员分布；原文专用三成分势尚未接入参考适配，当前不评分。",
+      "coverage": "complete_original_and_extended_labels",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 13416,
+      "n_enabled_models": 0,
+      "n_reference_models": 136,
+      "name_only_rows": 0,
+      "original_identifier_rows": 13416,
+      "reference": "Lövdal et al. (2022)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Dodd2023",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已保存原始及层级、扩展标签和 E／Lperp／Lz 参考值。原文专用引力势尚未适配。",
+      "coverage": "complete_hierarchy_labels",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 89428,
+      "n_enabled_models": 0,
+      "n_reference_models": 263,
+      "name_only_rows": 0,
+      "original_identifier_rows": 89428,
+      "reference": "Dodd et al. (2023)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Zhang2024",
+      "comparison_fields": [
+        "E",
+        "jphi",
+        "jr",
+        "jz"
+      ],
+      "compatibility_enabled": true,
+      "compatibility_note": "高分辨率样本来自 Zenodo 公开表，保留原始 DTG 名称和子结构标签。 低分辨率逐星表和群汇总表来源为 Zhang2024 (priv. comm.)。分组采用逐星表的 group 列，参考框采用组内逐星物理量的中值和样本标准差。",
+      "coverage": "published_HR_and_private_communication_LR",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 4113,
+      "n_enabled_models": 286,
+      "n_reference_models": 286,
+      "name_only_rows": 0,
+      "original_identifier_rows": 4113,
+      "reference": "Zhang et al. (2024) / Zhang2024 (priv. comm.)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Yuan2020",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已取得部分逐群及合并结构的均值/散布表；太阳位置、能量零点等参考条件未完整核实，尚未启用相容度。",
+      "coverage": "training_membership_not_obtained",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 19,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 0,
+      "reference": "Yuan et al. (2020)",
+      "verified_queried_identifier_rows": 19
+    },
+    {
+      "catalogue_id": "Limberg2021",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已取得17个独立DTG及4个大结构汇总；参考配置尚未完成适配，未把大结构汇总冒充所有38个DTG的分布。",
+      "coverage": "training_membership_not_obtained",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 18,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 0,
+      "reference": "Limberg et al. (2021)",
+      "verified_queried_identifier_rows": 18
+    },
+    {
+      "catalogue_id": "Ye2024",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "26群逐星映射尚未取得；表中7个大结构统计不能替代26个DTG各自的动力学散布，当前不评分。",
+      "coverage": "per_star_mapping_not_obtained",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 0,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 0,
+      "reference": "Ye et al. (2024)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Myeong2018",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "21个结构的Mean/MAD/Dispersion汇总已保存；尚未完整核实并适配原文太阳/动力学条件，当前不评分。",
+      "coverage": "author_request_required",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 0,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 0,
+      "reference": "Myeong et al. (2018)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Roederer2018",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "逐星候选组可查询；原文MWPotential2014参考处方尚未适配，当前不评分。",
+      "coverage": "complete_candidate_group_mapping",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 25,
+      "n_enabled_models": 0,
+      "n_reference_models": 8,
+      "name_only_rows": 0,
+      "original_identifier_rows": 25,
+      "reference": "Roederer, Hattori & Valluri (2018)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "CabreraGarcia2024",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "已取得正式版前10个DTG的参数摘录及DTG1的38名成员；完整97群电子表和参考配置仍待核实，当前不评分。",
+      "coverage": "DTG1_excerpt_only_full_97_not_obtained",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 38,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 38,
+      "reference": "Cabrera Garcia et al. (2024)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Xie2026",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "35星为Rg8/Rg9的后续观测子样本，不当作完整团块分布，当前不评分。",
+      "coverage": "observational_followup_subset_not_complete_new_DTG_catalogue",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 35,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 35,
+      "reference": "Xie et al. (2026)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "Kushniruk2026",
+      "comparison_fields": [],
+      "compatibility_enabled": false,
+      "compatibility_note": "宏观结构分类可查询，不当作新DTG分布，当前不评分。",
+      "coverage": "published_macrostructure_classifications_not_new_DTG_catalogue",
+      "derived_identifier_rows": 0,
+      "kind": "dtg",
+      "membership_rows": 4121,
+      "n_enabled_models": 0,
+      "n_reference_models": 0,
+      "name_only_rows": 0,
+      "original_identifier_rows": 4121,
+      "reference": "Kushniruk et al. (2026)",
+      "verified_queried_identifier_rows": 0
+    },
+    {
+      "catalogue_id": "gs_antoja2020",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 294344,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_caldwell2020",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 41,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_chandra2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 8,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ferguson2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 144,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_fu2018",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 24,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_grillmair2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 125,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ibata2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 47,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ibata2019_ocen",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 16,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ibata2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 5960,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ibata2024",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 24523,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_jensen2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 36,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_koposov2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 109,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_koposov2023",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 357,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_li2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 121,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_malhan2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 1,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_martin2013",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 11,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_martin2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 66,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_mateu2018",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 475,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_palau2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 115,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_palau2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 171,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_pricewhelan2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 3299,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_ramos2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 12183,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_shipp2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 146,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_sohn2016",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 20,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_williams2011",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 15,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "gs_yang2023",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 11,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Bonaca2020",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 43,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Hansen2020",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 166,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Kuzma2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 5,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Li2018",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 32,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Mohammed2026",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 47,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Tavangar2025",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 1689,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Valluri2025",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 261,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Yang2025",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 237,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "lit_Yuan2022",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 42,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Hermus2019",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 19,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_JhelumAPOGEE2021",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 1,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_JhelumWoudenberg2024",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 76,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Ji2020S5",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 42,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Li2017multi",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 23,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_NGC1261_1904",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 301,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Roederer2019Sylgr",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 2,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Roeser2020PscEri",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 1387,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_TurranburraWillka2026",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 6,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Usman2024_300S",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 10,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Viswanathan2023_RPM",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 3624,
+      "status": "published_evidence"
+    },
+    {
+      "catalogue_id": "new_Yuan2025C19",
+      "coverage": "per-source roles; no membership inference",
+      "kind": "stream",
+      "member_rows": 51,
+      "status": "published_evidence"
+    }
+  ],
+  "extensions": [
+    "stellar_streams"
+  ],
+  "group_rows": 1444,
+  "identity_enrichment": {
+    "source": "Public SIMBAD, Gaia DR3 and published source-table identity evidence",
+    "verified_objects": 339
+  },
+  "input_sha256": {
+    "dtg_catalogs/processed/catalogues.parquet": "94ff4e8636729249cf9623f3bef39b702279a7c7019815f4a241f95707f3fa24",
+    "dtg_catalogs/processed/group_statistics.parquet": "55b30d9a3aaa95e15b2371b0a4a1adc573ef24e9732d51f9bbd7faaf340c19f8",
+    "dtg_catalogs/processed/groups.parquet": "2e4539e34bd6552a063327f5de0c91b7112cb834db6e0c3e96ad37a230d6fad4",
+    "dtg_catalogs/processed/memberships.parquet": "5c887de13ddea6ffe270dceeca50f4425d038eaa8c068c10ba93a2bce26c174c",
+    "dtg_catalogs/processed/source_tables/Dodd2023/catalog.parquet": "31d05bed6f53d296e0c39f1f85439591171cf198d6750145b47bd798eb17ce03",
+    "dtg_catalogs/processed/source_tables/Gudin2021/table4.parquet": "c27078ef698beb715ab15f6c44c93b8b884ecee109b51b466176ac581044155f",
+    "dtg_catalogs/processed/source_tables/Hattori2023/members.parquet": "c10f0dc1f26276489233e58a9aa692c15f865f034de9a7fa76b5011f9ca16a37",
+    "dtg_catalogs/processed/source_tables/Lovdal2022/table2.parquet": "ac1380ae1f0f089a55b1408da8e7f0ed28da9a5c4a6b1dedff0d5d8e3cd73296",
+    "dtg_catalogs/processed/source_tables/Roederer2018/table4.parquet": "cc4353b31ef9c11f240ebb15aa842c1f99aa81b69cf706d57aa647b29b666394",
+    "dtg_catalogs/processed/source_tables/Shank2022_ApJ926/table7.parquet": "d6fd03a2f212348c3716a0541b4fc448cf6d5694c4a5a748f1f7c68309ebf56d",
+    "dtg_catalogs/processed/source_tables/Shank2022_ApJS261/table9.parquet": "b506f306fa48bbfb831d0442e54969095cbdaec947695f50c2f7ab923bfe03fd",
+    "dtg_catalogs/processed/source_tables/Shank2023/table13.parquet": "80e714cf0200f885ca553af9630924d22d6851c9fd9ff38c3341df26b271ccc6",
+    "dtg_catalogs/processed/source_tables/Zepeda2023/table12.parquet": "51b99af342ca301c06b4dd56c414c623fb4238f54818a24edcb3c19e0f0601f4",
+    "dtg_catalogs/processed/stars.parquet": "70596000edb58ecb27c6bc7b2454fea10da75d861fabf4cd9a44936c60d18902",
+    "dtg_catalogs/references/scientific_context.json": "1d4a0ee3149f1660d1e3ef11fa88a057354c6e0a687cbb2c93d439779d6fadb8",
+    "literature_membership_survey/config/dtg_review.json": "7388a3e15a2d00d24b43386c11e2846803c09eda2ca7e5554301ebef97a2c353",
+    "stellar_dynamics_web/reference_data/associations/identity_enrichment/resolved_identities.json": "678ebb78158cd4758e319ca9bb3fc275ff0c7aa50172bf23aba07aa576dd5262",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/LSVMP_HRdata_dynamics.csv": "61d0330672b67490daf97e32ee6b6925a76c846cbeef65fe1b8ea298cd20b5d9",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/VMPDR3xDR9_LSVMP_DTGs_associate_final.csv": "b9b79924b78651b0d7002c9657a908cc183caf402f9a891a32cff622977b433b",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/VMPDR3xDR9_LSVMP_autogroup_associate_final.csv": "3227a0758174550f73c967025b37bf92e6f3887ab7e8864c85813eec2c348342",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/Zhang2024_LR_HR_label_crosswalk.csv": "987ac4225b1afd4b5a284d4628aeb2fdf0d7797a879b11ad1cc78e2951a3853c",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/readme.txt": "55a0eeead4eb9d1ba2d386a4d31f376624e04c563d684c79fa37ba813957e113",
+    "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/zhang2024_group_labels.csv": "bdac283d0af0fefd9273ef938339b8e6e29c85c9ee9be600eef6a4cd7300ef92"
+  },
+  "kind_counts": {
+    "dtg": 1444,
+    "stream": 193
+  },
+  "limitations": [
+    "Exact-ID misses do not establish non-membership.",
+    "Reference profiles must be checked before scoring; all model centres alone are not sufficient."
+  ],
+  "member_rows": 114953,
+  "model_corrections": [
+    "corrections/zepeda2023_published_groups_v1.json"
+  ],
+  "models": 1133,
+  "original_files_unchanged": true,
+  "schema_version": "1.0",
+  "source": "compiled literature records and the Zhang2024 private-communication supplement",
+  "stream_extension": {
+    "catalogue_version": "3882ecbc632f8baf47de6f1d203836db7d6cc236517f88edb3bb00e80568d230",
+    "groups": 193,
+    "path": "stellar_streams",
+    "rows": 350432
+  },
+  "dodd2023_figure2": {
+    "retained_cluster_count": 89,
+    "excluded_cluster_ids": [
+      "67",
+      "86"
+    ],
+    "source_url": "https://pure.rug.nl/ws/portalfiles/portal/907287818/aa44546-22_1_.pdf#page=4",
+    "note": "Dodd 2023 的 CDS 原表含 91 个原始簇。论文图 2 保留 89 个簇，剔除的是 Cluster 67 和 Cluster 86。交叉匹配保留原始标签，并标记论文分析中剔除的原始簇。"
+  },
+  "group_annotations": [
+    "corrections/dtg_substructure_labels_v1.json"
+  ],
+  "public_distribution": {
+    "zhang2024_hr_members": 227,
+    "zhang2024_hr_groups": 131,
+    "zhang2024_hr_source": "https://zenodo.org/records/10780897",
+    "zhang2024_hr_sha256": "61d0330672b67490daf97e32ee6b6925a76c846cbeef65fe1b8ea298cd20b5d9",
+    "zhang2024_lr_citation": "Zhang2024 (priv. comm.)",
+    "zhang2024_lr_members": 3886,
+    "zhang2024_lr_groups": 286,
+    "zhang2024_lr_models": 286,
+    "zhang2024_source_sha256": {
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/LSVMP_HRdata_dynamics.csv": "61d0330672b67490daf97e32ee6b6925a76c846cbeef65fe1b8ea298cd20b5d9",
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/VMPDR3xDR9_LSVMP_DTGs_associate_final.csv": "b9b79924b78651b0d7002c9657a908cc183caf402f9a891a32cff622977b433b",
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/VMPDR3xDR9_LSVMP_autogroup_associate_final.csv": "3227a0758174550f73c967025b37bf92e6f3887ab7e8864c85813eec2c348342",
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/Zhang2024_LR_HR_label_crosswalk.csv": "987ac4225b1afd4b5a284d4628aeb2fdf0d7797a879b11ad1cc78e2951a3853c",
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/readme.txt": "55a0eeead4eb9d1ba2d386a4d31f376624e04c563d684c79fa37ba813957e113",
+      "stellar_dynamics_web/reference_data/associations/sources/Zhang2024/zhang2024_group_labels.csv": "bdac283d0af0fefd9273ef938339b8e6e29c85c9ee9be600eef6a4cd7300ef92"
+    }
+  }
+}

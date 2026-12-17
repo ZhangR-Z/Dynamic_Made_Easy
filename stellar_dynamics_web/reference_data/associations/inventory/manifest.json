@@ -1,0 +1,124 @@
+{
+  "acquired_stream_papers": 50,
+  "all_inventory_papers": 67,
+  "catalogue_version": "204444e978c9d10bc9640a777da1d22a7e4dcf0d6449ea7a1c9e200b6f330ded",
+  "counts": [
+    {
+      "candidate": 0,
+      "coordinate_epoch_known": 0,
+      "coordinate_epoch_unknown": 0,
+      "detection_candidate": 0,
+      "id_missing": 0,
+      "id_release_unknown": 0,
+      "invalid_gaia_id": 0,
+      "kind": "dtg",
+      "known_gaia_identity_keys": 50726,
+      "member": 0,
+      "membership_role_counts": "{\"algorithm_candidate\": 161, \"candidate_common_origin\": 25, \"expanded\": 47896, \"external_association\": 37, \"high_resolution_subset\": 227, \"macrostructure_label\": 4121, \"original\": 31179, \"preprint_stub_member\": 38, \"reassigned\": 355, \"refined_retained\": 30879, \"structure_followup\": 35}",
+      "membership_status_counts": "{\"(not provided)\": 114953}",
+      "no_id_or_coordinates": 0,
+      "non_member": 0,
+      "other_status": 0,
+      "relations": 114953,
+      "status_not_provided": 114953,
+      "unclassified": 0,
+      "with_coordinates": 0,
+      "with_gaia_id": 114953,
+      "with_known_release": 114953
+    },
+    {
+      "candidate": 316871,
+      "coordinate_epoch_known": 24648,
+      "coordinate_epoch_unknown": 325613,
+      "detection_candidate": 30483,
+      "id_missing": 300193,
+      "id_release_unknown": 87,
+      "invalid_gaia_id": 0,
+      "kind": "stream",
+      "known_gaia_identity_keys": 43222,
+      "member": 2609,
+      "membership_role_counts": "{\"candidate\": 316871, \"detection_candidate\": 30483, \"member\": 2609, \"non-member\": 44, \"unclassified\": 425}",
+      "membership_status_counts": "{\"candidate\": 316871, \"detection_candidate\": 30483, \"member\": 2609, \"non-member\": 44, \"unclassified\": 425}",
+      "no_id_or_coordinates": 0,
+      "non_member": 44,
+      "other_status": 0,
+      "relations": 350432,
+      "status_not_provided": 0,
+      "unclassified": 425,
+      "with_coordinates": 350261,
+      "with_gaia_id": 50239,
+      "with_known_release": 50152
+    }
+  ],
+  "created_at": "2026-12-17T09:03:25.137100+00:00",
+  "exact_duplicate_relation_rows": 0,
+  "index_memory_bytes": 165134391,
+  "indexed_papers": {
+    "dtg": 15,
+    "stream": 47
+  },
+  "limitations": [
+    "Counts describe literature relationships, not unique physical stars or confirmed members.",
+    "DTG membership_status is not supplied; preserve the original membership_role instead.",
+    "Gaia EDR3 and DR3 share the identity family. DR2 and DR4 require explicit official cross-links.",
+    "Unknown release IDs cannot be exact-matched across releases; unknown coordinate epochs remain uncertain candidates.",
+    "Raw-product row totals may count repeated file formats; they are not member counts.",
+    "These exports are documentation and downloads, not a second runtime matching database."
+  ],
+  "original_membership_rows": 465385,
+  "outputs": {
+    "catalogue_inventory.csv": {
+      "bytes": 23720,
+      "sha256": "c2bbf25ebe494c23ce7b29445f5d1ba42ee41e93301da3075fd07e634c6df8c9"
+    },
+    "dtg_members.parquet": {
+      "bytes": 6177755,
+      "sha256": "118aff6e94009e65580793e99db48fa5efef6b0d677305cfb8bcca5fb4f57bea"
+    },
+    "group_inventory.csv": {
+      "bytes": 890528,
+      "sha256": "012b1470420bbf49cc0cbd8947bd8a5142281bd58104ec0cd346be9561d52e3e"
+    },
+    "identity_review.csv": {
+      "bytes": 43475,
+      "sha256": "37ad5071a28c13a4311712d6b3c83ee2ce31e89a759f26f8e3e47e8dbc2c95be"
+    },
+    "membership_totals.csv": {
+      "bytes": 1088,
+      "sha256": "df24f057ddabf40adbba5cf8597192bcf8102c7776e18aa9f364964ac1616c2d"
+    },
+    "stream_members.parquet": {
+      "bytes": 24811623,
+      "sha256": "0da567b6da3e7c1a9fc2c3dd677e085617b4e13687e3755e16cff7f6445743ae"
+    },
+    "stream_source_inventory.csv": {
+      "bytes": 56205,
+      "sha256": "b214c5a11c7fed8d240681d0c79bcbbde357128c471e70e45f68ba41602b7b46"
+    }
+  },
+  "registered_groups": {
+    "dtg": 1444,
+    "stream": 193
+  },
+  "registered_papers": {
+    "dtg": 17,
+    "stream": 47
+  },
+  "schema": "literature-membership-inventory-1",
+  "source_products": 85,
+  "source_sha256": {
+    "stellar_dynamics_web/reference_data/associations/corrections/dtg_substructure_labels_v1.json": "24f666a03200ce9b5791897394320c89fa47ff58f80ddf0e455766fff705ca66",
+    "stellar_dynamics_web/reference_data/associations/corrections/zepeda2023_published_groups_v1.json": "48766631af2009cb7111cf375d48bc614b211f13a9a757c9c7ffd67146d1b8d1",
+    "stellar_dynamics_web/reference_data/associations/groups.parquet": "23f3ed6989023be8345b5c9843eaa985b5a411c690aadcd779586f88efab66a3",
+    "stellar_dynamics_web/reference_data/associations/manifest.json": "945588e9fefa4435cc0e3900efa47293225459af44779dff090767925fa89213",
+    "stellar_dynamics_web/reference_data/associations/members.parquet": "07b409cd1ddedf6a35eee7560c40e8f9d657eee721d569cd675f6b6a6b591609",
+    "stellar_dynamics_web/reference_data/associations/models.json": "3254134df17853ee3ab3a277404ec29fe8dea9285e2dc93f246388ba5288a29d",
+    "stellar_dynamics_web/reference_data/associations/profiles.json": "0e6c98b8f0d36c30e3b4f4718e32905b3f3d04da88a85223210155ea84da8f3f",
+    "stellar_dynamics_web/reference_data/associations/stellar_streams/groups.parquet": "8200543cf0b5809dec0f044669cae89fe28d5b7d264b52b1f8b5c556de6083ae",
+    "stellar_dynamics_web/reference_data/associations/stellar_streams/members.parquet": "4ad4eb289b94bb234dc54a3ed1cd0855a50cd51140287f86b232e625ccd1b416",
+    "stellar_dynamics_web/reference_data/associations/stellar_streams/models.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "stellar_dynamics_web/reference_data/associations/stellar_streams/profiles.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "stellar_dynamics_web/reference_data/streams/member_source_inventory.csv": "b0a8a39fe968669ae5a51a36fbfea92c023360498ca2d6e10d86be35c36be58c"
+  },
+  "sources_unchanged": true
+}

@@ -1,0 +1,4978 @@
+{
+  "schema_version": "1.0",
+  "correction_id": "zepeda2023_published_groups_v1",
+  "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+  "reason": "Member-table reconstructions disagree with published group statistics; use Tables 5/14/17.",
+  "input_sha256": {
+    "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+    "dtg_catalogs/processed/source_tables/Zepeda2023/cdtgs.parquet": "bc6bd5915059225b5daab9bc6d75bb9bc0d032ee7eda0dd10c540bac7ca45453",
+    "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+    "dtg_catalogs/processed/source_tables/Zepeda2023/table14.parquet": "7c9f31f520cc5417a0beb27dac91117faee093688977bd027d498fe41fe851f6",
+    "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+    "dtg_catalogs/processed/source_tables/Zepeda2023/table17.parquet": "7c40f148ae76aafcf7590f44123983a429a1b7266fd4889722b62a9925e41c94"
+  },
+  "member_count_conflicts": [
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:1-GII",
+      "published_n": 10,
+      "membership_n": 9
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:3-GII",
+      "published_n": 4,
+      "membership_n": 7
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:4-GII",
+      "published_n": 4,
+      "membership_n": 6
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:5-GII",
+      "published_n": 4,
+      "membership_n": 3
+    }
+  ],
+  "replacements": [
+    {
+      "group_key": "Zepeda2023:main:1",
+      "previous_model_sha256": "b5ba3448206286838520d9225b712a758b101e5b3b72b8b411a50ab1332130e7",
+      "model": {
+        "group_key": "Zepeda2023:main:1",
+        "group_uid": "Zepeda2023:main:1",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG1",
+        "substructure": "H22:DTC-24, IR18:A,  :CDTG-11, H22:DTC-3, DS22b:DTG-51, DG22b:CDTG-16, IR18:C, H22:DTC-4, DG22b:CDTG-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -164200.0,
+          "jr": 161.2,
+          "jphi": 1273.1,
+          "jz": 63.0
+        },
+        "scales": {
+          "E": 2400.0,
+          "jr": 61.8,
+          "jphi": 69.6,
+          "jz": 40.1
+        },
+        "n_reference": 17,
+        "n_members": 17,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:2",
+      "previous_model_sha256": "60337cec5238d1731ef9e86edba0c207e897c298ec270fbc474520788a5ef398",
+      "model": {
+        "group_key": "Zepeda2023:main:2",
+        "group_uid": "Zepeda2023:main:2",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG2",
+        "substructure": "GL21:DTG-31, H22:DTC-16, DS22a:DTG-50, GC21:Sequoia, KM22:Fimbulthul, DS22b:DTG-18",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -182400.0,
+          "jr": 291.4,
+          "jphi": -562.3,
+          "jz": 83.2
+        },
+        "scales": {
+          "E": 4000.0,
+          "jr": 80.3,
+          "jphi": 87.1,
+          "jz": 41.9
+        },
+        "n_reference": 12,
+        "n_members": 12,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:3",
+      "previous_model_sha256": "4d97f734c577192d030a6da42064a14bf3b2d15741e8f3b1ef6e7cd73f96dc7f",
+      "model": {
+        "group_key": "Zepeda2023:main:3",
+        "group_uid": "Zepeda2023:main:3",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG3",
+        "substructure": "I'itoi, GM18b:Rg5, GL21:DTG-6, KM22:C-3, KM22:Gaia-6",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -153400.0,
+          "jr": 156.7,
+          "jphi": -911.0,
+          "jz": 707.2
+        },
+        "scales": {
+          "E": 4100.0,
+          "jr": 79.4,
+          "jphi": 178.2,
+          "jz": 128.5
+        },
+        "n_reference": 11,
+        "n_members": 11,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:4",
+      "previous_model_sha256": "0c053106331d53285e40058252715e28753b55dc9581217a1e1bed2fb28deb09",
+      "model": {
+        "group_key": "Zepeda2023:main:4",
+        "group_uid": "Zepeda2023:main:4",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG4",
+        "substructure": "GSE, AH17:VelHel-6, H22:DTC-3, KM22:C-3, DS22b:DTG-137",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -172200.0,
+          "jr": 396.6,
+          "jphi": 550.6,
+          "jz": 165.3
+        },
+        "scales": {
+          "E": 2100.0,
+          "jr": 27.5,
+          "jphi": 93.6,
+          "jz": 44.6
+        },
+        "n_reference": 10,
+        "n_members": 10,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:5",
+      "previous_model_sha256": "28f8e20b290a315075c0f01da3a8e6a91ba641bc82f643f0d3f321ac952d8718",
+      "model": {
+        "group_key": "Zepeda2023:main:5",
+        "group_uid": "Zepeda2023:main:5",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG5",
+        "substructure": "GSE, KM22:C-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -172800.0,
+          "jr": 314.9,
+          "jphi": -63.4,
+          "jz": 628.9
+        },
+        "scales": {
+          "E": 2400.0,
+          "jr": 42.5,
+          "jphi": 146.9,
+          "jz": 53.5
+        },
+        "n_reference": 10,
+        "n_members": 10,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:6",
+      "previous_model_sha256": "2f289891b09c2d89496aa21a1e88b90c90cdeeffe010857c904861cc26c55239",
+      "model": {
+        "group_key": "Zepeda2023:main:6",
+        "group_uid": "Zepeda2023:main:6",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG6",
+        "substructure": "Thamnos, DG22b:CDTG-27, ZY20b:DTG-33, HL20:GR-2, H22:DTC-16, GC21:Sequoia, KM22:Gunnthra, KM22:C-3, KM22:Gaia-6, EV21:NGC 6235, EV21:NGC 6356",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -170400.0,
+          "jr": 137.0,
+          "jphi": -875.8,
+          "jz": 266.7
+        },
+        "scales": {
+          "E": 4900.0,
+          "jr": 69.3,
+          "jphi": 140.7,
+          "jz": 99.1
+        },
+        "n_reference": 10,
+        "n_members": 10,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:7",
+      "previous_model_sha256": "830c2e074ccf3ac9faf648738ffe694f94cb8e5c0b859566c35de1127b2cab0e",
+      "model": {
+        "group_key": "Zepeda2023:main:7",
+        "group_uid": "Zepeda2023:main:7",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG7",
+        "substructure": "GSE, SL22:3, DS22b:DTG-27, DS22b:DTG-7",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -181400.0,
+          "jr": 499.3,
+          "jphi": 259.5,
+          "jz": 74.2
+        },
+        "scales": {
+          "E": 1799.9999999999998,
+          "jr": 71.1,
+          "jphi": 119.0,
+          "jz": 29.5
+        },
+        "n_reference": 9,
+        "n_members": 9,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:8",
+      "previous_model_sha256": "5343ed2533231208f5e4431a5996e21dea3f82bbd5d43da137aa090ecd5d0458",
+      "model": {
+        "group_key": "Zepeda2023:main:8",
+        "group_uid": "Zepeda2023:main:8",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG8",
+        "substructure": "GSE, GL21:DTG-34, H22:DTC-2, DS22b:DTG-95, DG22b:CDTG-28, DS22b:DTG-30, GC21:Sausage, DG22b:CDTG-9, DG22b:CDTG-13, GL21:DTG-28, SL22:1",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -167800.0,
+          "jr": 811.8,
+          "jphi": -186.6,
+          "jz": 20.3
+        },
+        "scales": {
+          "E": 3599.9999999999995,
+          "jr": 51.7,
+          "jphi": 88.7,
+          "jz": 63.9
+        },
+        "n_reference": 9,
+        "n_members": 9,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:9",
+      "previous_model_sha256": "ae93e2036dadda5ce56e10001490f58b85f539a9de9d9a36fd547bcd751fa734",
+      "model": {
+        "group_key": "Zepeda2023:main:9",
+        "group_uid": "Zepeda2023:main:9",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG9",
+        "substructure": "LMS-1, GL21:DTG-17, DS22b:DTG-38, FS19:IH, HL19:GL-1, KM22:C-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -162000.0,
+          "jr": 180.3,
+          "jphi": 699.4,
+          "jz": 584.0
+        },
+        "scales": {
+          "E": 3800.0,
+          "jr": 45.3,
+          "jphi": 55.8,
+          "jz": 90.2
+        },
+        "n_reference": 9,
+        "n_members": 9,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:10",
+      "previous_model_sha256": "bb57eb2dac3aee4919ea65cb02648455ea454003e33722772c05a2f2060b38a7",
+      "model": {
+        "group_key": "Zepeda2023:main:10",
+        "group_uid": "Zepeda2023:main:10",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG10",
+        "substructure": "DS22b:DTG-22",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -170700.0,
+          "jr": 242.0,
+          "jphi": 879.4,
+          "jz": 144.2
+        },
+        "scales": {
+          "E": 2200.0,
+          "jr": 8.3,
+          "jphi": 47.9,
+          "jz": 29.2
+        },
+        "n_reference": 8,
+        "n_members": 8,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:11",
+      "previous_model_sha256": "875cb5af8b5ecb89dbfb3ccf0abaa3fe904e97a3affbd26b48269205c7ed53e3",
+      "model": {
+        "group_key": "Zepeda2023:main:11",
+        "group_uid": "Zepeda2023:main:11",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG11",
+        "substructure": "GSE, H22:DTC-15, DS22b:DTG-79, GM17:Comoving, DS22a:DTG-29, DS22b:DTG-20, DS22b:DTG-135",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -186100.0,
+          "jr": 400.9,
+          "jphi": 146.8,
+          "jz": 183.3
+        },
+        "scales": {
+          "E": 5000.0,
+          "jr": 58.7,
+          "jphi": 84.3,
+          "jz": 33.8
+        },
+        "n_reference": 8,
+        "n_members": 8,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:12",
+      "previous_model_sha256": "ad34aae489a884fb55b70cb693af4b7989c4e206a6bce049e262b5b12ea5b16c",
+      "model": {
+        "group_key": "Zepeda2023:main:12",
+        "group_uid": "Zepeda2023:main:12",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG12",
+        "substructure": "HL19:GL-1, KM22:C-3, KM22:NGC7089",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -171500.0,
+          "jr": 268.9,
+          "jphi": 604.6,
+          "jz": 302.0
+        },
+        "scales": {
+          "E": 1799.9999999999998,
+          "jr": 40.1,
+          "jphi": 60.3,
+          "jz": 52.2
+        },
+        "n_reference": 7,
+        "n_members": 7,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:13",
+      "previous_model_sha256": "f1cbc52d5a2f21e02ff57a00c77b4600600676bca976c25fc9cfbf94b39e84d2",
+      "model": {
+        "group_key": "Zepeda2023:main:13",
+        "group_uid": "Zepeda2023:main:13",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG13",
+        "substructure": "DS22b:DTG-35",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -163400.0,
+          "jr": 31.8,
+          "jphi": 1552.4,
+          "jz": 37.3
+        },
+        "scales": {
+          "E": 2400.0,
+          "jr": 7.5,
+          "jphi": 61.9,
+          "jz": 28.3
+        },
+        "n_reference": 7,
+        "n_members": 7,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:14",
+      "previous_model_sha256": "a933aa6e0c1e101067c14b7ba8e690de816e63bfc260aa31cf6f33e6397f2cdd",
+      "model": {
+        "group_key": "Zepeda2023:main:14",
+        "group_uid": "Zepeda2023:main:14",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG14",
+        "substructure": "DS22a:DTG-6, GL21:DTG-4, H22:DTC-1, KM22:C-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -145400.0,
+          "jr": 246.5,
+          "jphi": -7.9,
+          "jz": 1410.4
+        },
+        "scales": {
+          "E": 5500.0,
+          "jr": 87.1,
+          "jphi": 440.2,
+          "jz": 105.3
+        },
+        "n_reference": 7,
+        "n_members": 7,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:15",
+      "previous_model_sha256": "9a62f861a60516273fe4ee1effa469a2ee8e859941e100bc83391da3308fd1f6",
+      "model": {
+        "group_key": "Zepeda2023:main:15",
+        "group_uid": "Zepeda2023:main:15",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG15",
+        "substructure": "LMS-1, H22:DTC-29, FS19:OH, KM22:C-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -148700.0,
+          "jr": 455.8,
+          "jphi": 413.2,
+          "jz": 972.8
+        },
+        "scales": {
+          "E": 5100.0,
+          "jr": 113.3,
+          "jphi": 176.5,
+          "jz": 49.1
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:16",
+      "previous_model_sha256": "52ef79e9d9bfb657efb97c08f3598c417814710f855acb8896af55c62016a5ca",
+      "model": {
+        "group_key": "Zepeda2023:main:16",
+        "group_uid": "Zepeda2023:main:16",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG16",
+        "substructure": "GSE, DG22b:CDTG-21, H22:DTC-3, KM22:NGC7089",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -153000.0,
+          "jr": 810.1,
+          "jphi": 457.0,
+          "jz": 188.6
+        },
+        "scales": {
+          "E": 3500.0000000000005,
+          "jr": 16.7,
+          "jphi": 63.8,
+          "jz": 59.7
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:17",
+      "previous_model_sha256": "576fb4d31361dd97c830b9fd3c966c71a18e86df27851be69ac428d88b9414ee",
+      "model": {
+        "group_key": "Zepeda2023:main:17",
+        "group_uid": "Zepeda2023:main:17",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG17",
+        "substructure": "GSE, SL22:59, H22:DTC-22, SM20:Sausage, GC21:Sausage",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -136800.0,
+          "jr": 1284.8,
+          "jphi": -158.1,
+          "jz": 515.3
+        },
+        "scales": {
+          "E": 2800.0,
+          "jr": 72.6,
+          "jphi": 80.5,
+          "jz": 97.6
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:18",
+      "previous_model_sha256": "5f92cb8b15b80474ee52b79ee2f6b0fe2b15035986de21718722b1f632d2c574",
+      "model": {
+        "group_key": "Zepeda2023:main:18",
+        "group_uid": "Zepeda2023:main:18",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG18",
+        "substructure": "DS22a:DTG-6",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -140700.0,
+          "jr": 148.8,
+          "jphi": -90.4,
+          "jz": 1917.9
+        },
+        "scales": {
+          "E": 4900.0,
+          "jr": 163.8,
+          "jphi": 187.0,
+          "jz": 113.4
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:19",
+      "previous_model_sha256": "7934f30bffa2db7d14ddac0d8a2877e3d0495ede9b01c1fa995f1656f178d491",
+      "model": {
+        "group_key": "Zepeda2023:main:19",
+        "group_uid": "Zepeda2023:main:19",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG19",
+        "substructure": "new",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -170300.0,
+          "jr": 42.1,
+          "jphi": 1122.0,
+          "jz": 197.8
+        },
+        "scales": {
+          "E": 2000.0,
+          "jr": 33.6,
+          "jphi": 21.2,
+          "jz": 4.2
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:20",
+      "previous_model_sha256": "cc550544ec9aac56828f16acb67cb7b44a44d443fe9f332a5d01f3d891b6587a",
+      "model": {
+        "group_key": "Zepeda2023:main:20",
+        "group_uid": "Zepeda2023:main:20",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG20",
+        "substructure": "GSE, DS22b:DTG-12, EV21:Ryu 879 (RLGC 2)",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -168200.0,
+          "jr": 618.5,
+          "jphi": 279.8,
+          "jz": 194.6
+        },
+        "scales": {
+          "E": 3300.0,
+          "jr": 21.6,
+          "jphi": 138.9,
+          "jz": 16.6
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:21",
+      "previous_model_sha256": "1f99d56e921548d651c07e8439717d3ca8543cc949017ca7a52e3b32fa033a1d",
+      "model": {
+        "group_key": "Zepeda2023:main:21",
+        "group_uid": "Zepeda2023:main:21",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG21",
+        "substructure": "Thamnos, DS22b:DTG-170, DS22a:DTG-51, GL21:DTG-31, SM20:SeqG1, GC21:Sequoia",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -168800.0,
+          "jr": 254.5,
+          "jphi": -901.7,
+          "jz": 80.4
+        },
+        "scales": {
+          "E": 3300.0,
+          "jr": 28.0,
+          "jphi": 79.0,
+          "jz": 43.4
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:22",
+      "previous_model_sha256": "f657eeec0975ab95a1287b76cd05fea1580f20e3ac32ebd763d05b4c9b41f4c2",
+      "model": {
+        "group_key": "Zepeda2023:main:22",
+        "group_uid": "Zepeda2023:main:22",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG22",
+        "substructure": "Splashed Disk",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -187300.0,
+          "jr": 76.0,
+          "jphi": 287.0,
+          "jz": 491.7
+        },
+        "scales": {
+          "E": 5800.0,
+          "jr": 33.2,
+          "jphi": 45.6,
+          "jz": 70.7
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:23",
+      "previous_model_sha256": "e228cf34e5944e044bc3d7a1e1a318a1b12fc92250129407cbfa233fa6ed98ec",
+      "model": {
+        "group_key": "Zepeda2023:main:23",
+        "group_uid": "Zepeda2023:main:23",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG23",
+        "substructure": "FS19:IH, KM22:C-3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -173900.0,
+          "jr": 77.4,
+          "jphi": 420.3,
+          "jz": 672.2
+        },
+        "scales": {
+          "E": 1700.0000000000002,
+          "jr": 68.7,
+          "jphi": 45.7,
+          "jz": 61.4
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:24",
+      "previous_model_sha256": "412ad1929464df7c4494a745e432d4b8d3e35802312891dc6928c616760ff04d",
+      "model": {
+        "group_key": "Zepeda2023:main:24",
+        "group_uid": "Zepeda2023:main:24",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG24",
+        "substructure": "DS22b:DTG-161",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -150300.0,
+          "jr": 59.1,
+          "jphi": 1995.8,
+          "jz": 57.5
+        },
+        "scales": {
+          "E": 1500.0,
+          "jr": 7.3,
+          "jphi": 144.6,
+          "jz": 44.5
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:25",
+      "previous_model_sha256": "4e8a493758099312a0b3495ce87c23371bca40c971838557e284e4dc033041c9",
+      "model": {
+        "group_key": "Zepeda2023:main:25",
+        "group_uid": "Zepeda2023:main:25",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG25",
+        "substructure": "GSE, GL21:DTG-11, SM20:Sausage, DG22b:CDTG-21, GL21:DTG-21, DS22b:DTG-98, SL22:3",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -145400.0,
+          "jr": 1279.9,
+          "jphi": -127.7,
+          "jz": 98.7
+        },
+        "scales": {
+          "E": 4100.0,
+          "jr": 80.3,
+          "jphi": 214.4,
+          "jz": 21.3
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:26",
+      "previous_model_sha256": "ee159ef2f2f176f22b70803d7fb5aa60111dde457c758025e9abe2c0977b631a",
+      "model": {
+        "group_key": "Zepeda2023:main:26",
+        "group_uid": "Zepeda2023:main:26",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG26",
+        "substructure": "DS22b:DTG-4, ZY20b:DTG-44, GM17:Comoving, KM22:C-3, DS22a:DTG-4",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -167200.0,
+          "jr": 113.7,
+          "jphi": -164.1,
+          "jz": 983.4
+        },
+        "scales": {
+          "E": 3900.0,
+          "jr": 50.9,
+          "jphi": 207.4,
+          "jz": 27.6
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:27",
+      "previous_model_sha256": "c8316efb3e6783c212605e7547ed41e9d4731d9ffc29bb33abe088cab9f35e0f",
+      "model": {
+        "group_key": "Zepeda2023:main:27",
+        "group_uid": "Zepeda2023:main:27",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG27",
+        "substructure": "new",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -134000.0,
+          "jr": 224.6,
+          "jphi": 2492.1,
+          "jz": 54.7
+        },
+        "scales": {
+          "E": 3400.0000000000005,
+          "jr": 54.5,
+          "jphi": 100.3,
+          "jz": 33.6
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:28",
+      "previous_model_sha256": "b9f8d2b638450b24a4be602b1ea0e3528bfe67fc061960caf4eccd6267cd631c",
+      "model": {
+        "group_key": "Zepeda2023:main:28",
+        "group_uid": "Zepeda2023:main:28",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG28",
+        "substructure": "GSE",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -217400.0,
+          "jr": 145.5,
+          "jphi": -57.3,
+          "jz": 113.6
+        },
+        "scales": {
+          "E": 2600.0,
+          "jr": 61.2,
+          "jphi": 98.6,
+          "jz": 4.1
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:29",
+      "previous_model_sha256": "8eee7ea367e7e48a6ae24e07dd1081ba938c9cf2c5d3af7c70dcf776568a203c",
+      "model": {
+        "group_key": "Zepeda2023:main:29",
+        "group_uid": "Zepeda2023:main:29",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG29",
+        "substructure": "GSE, GL21:DTG-34, GL21:DTG-35, FS19:P, SL22:3, GC21:Sausage, DS22b:DTG-168",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -173900.0,
+          "jr": 711.6,
+          "jphi": 95.5,
+          "jz": 55.7
+        },
+        "scales": {
+          "E": 1100.0,
+          "jr": 19.6,
+          "jphi": 110.1,
+          "jz": 14.3
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:30",
+      "previous_model_sha256": "fcfa545c2d53a00892b9f658a73be0460651422525408e0ab7393ddc6170771f",
+      "model": {
+        "group_key": "Zepeda2023:main:30",
+        "group_uid": "Zepeda2023:main:30",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG30",
+        "substructure": "GSE, FS19:OH, FS19:IH, GM17:Comoving, SM20:Sausage",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -133800.0,
+          "jr": 1167.6,
+          "jphi": -104.5,
+          "jz": 801.2
+        },
+        "scales": {
+          "E": 2300.0,
+          "jr": 87.7,
+          "jphi": 128.6,
+          "jz": 35.8
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:31",
+      "previous_model_sha256": "a8c55f1d4bc428a7528c0988daa022f94dbeab2e54a2d132f009b04840acb1dc",
+      "model": {
+        "group_key": "Zepeda2023:main:31",
+        "group_uid": "Zepeda2023:main:31",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG31",
+        "substructure": "GSE, DS22a:DTG-8, DS22b:DTG-156, GC21:Sausage, KM22:NGC7089",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -150300.0,
+          "jr": 978.3,
+          "jphi": 164.9,
+          "jz": 314.1
+        },
+        "scales": {
+          "E": 4800.0,
+          "jr": 59.5,
+          "jphi": 53.2,
+          "jz": 43.3
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:32",
+      "previous_model_sha256": "8b5873924108c50f488951fdedbfd2d43ffe0307fe834f9e6029c022b000e9e9",
+      "model": {
+        "group_key": "Zepeda2023:main:32",
+        "group_uid": "Zepeda2023:main:32",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG32",
+        "substructure": "FS19:IH, KM22:NGC7089, EV21:FSR 1758",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -150900.0,
+          "jr": 519.3,
+          "jphi": 1062.6,
+          "jz": 255.6
+        },
+        "scales": {
+          "E": 3100.0,
+          "jr": 104.0,
+          "jphi": 82.1,
+          "jz": 21.4
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:33",
+      "previous_model_sha256": "caa0ff43b9b07a68264d4b02ce6cd8bf1d955517f3e2f54e46dcee9d5f2f81be",
+      "model": {
+        "group_key": "Zepeda2023:main:33",
+        "group_uid": "Zepeda2023:main:33",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG33",
+        "substructure": "GSE, GL21:DTG-20",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -150300.0,
+          "jr": 889.2,
+          "jphi": -573.3,
+          "jz": 91.3
+        },
+        "scales": {
+          "E": 3500.0000000000005,
+          "jr": 20.8,
+          "jphi": 148.6,
+          "jz": 31.4
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:34",
+      "previous_model_sha256": "a39f0a67b8286aea54c8534e4f886456ba57d1f54a7d5474868c53416e321e46",
+      "model": {
+        "group_key": "Zepeda2023:main:34",
+        "group_uid": "Zepeda2023:main:34",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG34",
+        "substructure": "GSE, GM17:Comoving, SM20:Sausage, GC21:Sausage, GL21:DTG-11, KM22:Hrid, DS22a:DTG-27, DS22b:DTG-50, SL22:7",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -134500.0,
+          "jr": 1593.8,
+          "jphi": 181.2,
+          "jz": 63.7
+        },
+        "scales": {
+          "E": 3599.9999999999995,
+          "jr": 67.9,
+          "jphi": 393.4,
+          "jz": 16.2
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:35",
+      "previous_model_sha256": "945850475b1300181bce2f2cc94edb8206932658f536734da848d6f9d2090007",
+      "model": {
+        "group_key": "Zepeda2023:main:35",
+        "group_uid": "Zepeda2023:main:35",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG35",
+        "substructure": "GSE, GL21:DTG-38, ZY20b:DTG-40, GC21:Sausage, DS22b:DTG-71",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -181400.0,
+          "jr": 663.7,
+          "jphi": -22.2,
+          "jz": 37.7
+        },
+        "scales": {
+          "E": 1400.0,
+          "jr": 22.1,
+          "jphi": 31.4,
+          "jz": 13.4
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:36",
+      "previous_model_sha256": "2866d4666a8d6e9d9f5e1d3c8727c1f4ed6d639ad97dc208a08cce8bfab00d61",
+      "model": {
+        "group_key": "Zepeda2023:main:36",
+        "group_uid": "Zepeda2023:main:36",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG36",
+        "substructure": "GSE, DS22b:DTG-27, DS22b:DTG-45, GC21:Sausage, DS22a:DTG-17",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -185100.0,
+          "jr": 516.0,
+          "jphi": 81.5,
+          "jz": 103.8
+        },
+        "scales": {
+          "E": 2100.0,
+          "jr": 34.3,
+          "jphi": 59.3,
+          "jz": 23.3
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:37",
+      "previous_model_sha256": "ee7e127ddccec1a856f4a9c79b60ce5985684360ae96b61027837a53d8240b66",
+      "model": {
+        "group_key": "Zepeda2023:main:37",
+        "group_uid": "Zepeda2023:main:37",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG37",
+        "substructure": "H22:DTC-4",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -179600.0,
+          "jr": 38.6,
+          "jphi": 891.0,
+          "jz": 181.2
+        },
+        "scales": {
+          "E": 2300.0,
+          "jr": 21.9,
+          "jphi": 59.6,
+          "jz": 22.5
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:38",
+      "previous_model_sha256": "7beb2351343f7553ec4c056c3c7f542c3dd070790d87965938c3cb6dff814f16",
+      "model": {
+        "group_key": "Zepeda2023:main:38",
+        "group_uid": "Zepeda2023:main:38",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG38",
+        "substructure": "MWTD, DS22b:DTG-43, DS22a:DTG-44",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -186100.0,
+          "jr": 174.9,
+          "jphi": 701.8,
+          "jz": 63.1
+        },
+        "scales": {
+          "E": 2400.0,
+          "jr": 18.5,
+          "jphi": 61.3,
+          "jz": 5.5
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:39",
+      "previous_model_sha256": "1b35a3fb971fa539d745958db36cbd1019cd6204b383d54a29dd7898da789dab",
+      "model": {
+        "group_key": "Zepeda2023:main:39",
+        "group_uid": "Zepeda2023:main:39",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG39",
+        "substructure": "GSE, KM22:NGC7089",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -145600.0,
+          "jr": 860.9,
+          "jphi": 548.3,
+          "jz": 377.3
+        },
+        "scales": {
+          "E": 1600.0,
+          "jr": 38.1,
+          "jphi": 36.5,
+          "jz": 42.0
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:main:40",
+      "previous_model_sha256": "11c25ebcd5652063d437bf2b4855e9613c6c155c3a76095ace74fec54b2a59b4",
+      "model": {
+        "group_key": "Zepeda2023:main:40",
+        "group_uid": "Zepeda2023:main:40",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "main",
+        "display_name": "CDTG40",
+        "substructure": "GL21:DTG-19, GC21:Sequoia, EV21:Pfleiderer 2",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -159900.0,
+          "jr": 389.1,
+          "jphi": -1050.4,
+          "jz": 96.5
+        },
+        "scales": {
+          "E": 1400.0,
+          "jr": 20.4,
+          "jphi": 95.9,
+          "jz": 50.0
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 5 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table5",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct5_mrt.txt",
+        "source_sha256": "edc67044b72f7acbec0b859e2576195205058f8463604579781fc2967a06e3f3",
+        "cds_source_table": "cdtgs",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:1-GI",
+      "previous_model_sha256": "9461b552161e38e1469e9563274eace814823c464a078434da085deab93de93d",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:1-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:1-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "1-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -180500.0,
+          "jr": 286.4,
+          "jphi": -634.0,
+          "jz": 84.8
+        },
+        "scales": {
+          "E": 3500.0000000000005,
+          "jr": 132.1,
+          "jphi": 197.4,
+          "jz": 26.6
+        },
+        "n_reference": 11,
+        "n_members": 11,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:2-GI",
+      "previous_model_sha256": "05e3df9ea29033b8c55275f985942d4950ef8f135748d62c727440bcbc8cc908",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:2-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:2-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "2-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -164800.0,
+          "jr": 184.6,
+          "jphi": 1280.6,
+          "jz": 69.5
+        },
+        "scales": {
+          "E": 2900.0,
+          "jr": 61.3,
+          "jphi": 62.0,
+          "jz": 38.6
+        },
+        "n_reference": 8,
+        "n_members": 8,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:3-GI",
+      "previous_model_sha256": "cb781a35315c93d823bf5afb4c86c0e8a95170705ccaa771a83b0a8eb69c12db",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:3-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:3-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "3-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -172300.0,
+          "jr": 392.9,
+          "jphi": 686.7,
+          "jz": 116.0
+        },
+        "scales": {
+          "E": 2600.0,
+          "jr": 38.9,
+          "jphi": 73.8,
+          "jz": 40.0
+        },
+        "n_reference": 7,
+        "n_members": 7,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:4-GI",
+      "previous_model_sha256": "0181946b4b48953d2e299941a3aaff23be25c39e4253520111a7fc78fac2101a",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:4-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:4-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "4-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -163000.0,
+          "jr": 197.1,
+          "jphi": 648.9,
+          "jz": 563.0
+        },
+        "scales": {
+          "E": 6000.0,
+          "jr": 50.1,
+          "jphi": 92.5,
+          "jz": 116.6
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:5-GI",
+      "previous_model_sha256": "de45fe524240aa3944946e433b9940724138166d2965741b36b405819d33f8b6",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:5-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:5-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "5-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -164100.0,
+          "jr": 31.8,
+          "jphi": 1543.6,
+          "jz": 40.6
+        },
+        "scales": {
+          "E": 2700.0,
+          "jr": 6.0,
+          "jphi": 48.5,
+          "jz": 30.2
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:6-GI",
+      "previous_model_sha256": "0c88c556900c5d2e7a0f2060026d8cfa7c76a99dc259776d63d166e2994b599b",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:6-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:6-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "6-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -144100.0,
+          "jr": 417.0,
+          "jphi": 221.0,
+          "jz": 1338.0
+        },
+        "scales": {
+          "E": 6300.0,
+          "jr": 259.5,
+          "jphi": 191.1,
+          "jz": 140.4
+        },
+        "n_reference": 6,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:7-GI",
+      "previous_model_sha256": "533a027299cda766471cf0086492fb8c7c7920e7b01a3b14b548b48acdc23047",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:7-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:7-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "7-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -148200.0,
+          "jr": 168.9,
+          "jphi": -918.9,
+          "jz": 826.6
+        },
+        "scales": {
+          "E": 600.0,
+          "jr": 131.5,
+          "jphi": 170.5,
+          "jz": 43.4
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:8-GI",
+      "previous_model_sha256": "d3cd5b753f83fbbe59c06d644edcb87d5ae8706b713ad073d9b69a0683485bda",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:8-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:8-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "8-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -179900.0,
+          "jr": 448.1,
+          "jphi": 373.5,
+          "jz": 96.8
+        },
+        "scales": {
+          "E": 1100.0,
+          "jr": 23.3,
+          "jphi": 85.5,
+          "jz": 20.6
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:9-GI",
+      "previous_model_sha256": "9e032e4a9c817124db9a1cecd3c382f1926a5b224d17423fc2c053bec1cf90ba",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:9-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:9-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "9-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -130800.0,
+          "jr": 211.7,
+          "jphi": 130.2,
+          "jz": 2001.7
+        },
+        "scales": {
+          "E": 1900.0,
+          "jr": 257.9,
+          "jphi": 327.0,
+          "jz": 30.3
+        },
+        "n_reference": 5,
+        "n_members": 5,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:10-GI",
+      "previous_model_sha256": "2e2c58f5f75a60432b282e66aec19e53184d75131ea2f922b24d168e4f576fab",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:10-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:10-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "10-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -159700.0,
+          "jr": 828.2,
+          "jphi": 121.9,
+          "jz": 233.3
+        },
+        "scales": {
+          "E": 2700.0,
+          "jr": 62.9,
+          "jphi": 32.2,
+          "jz": 24.8
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:11-GI",
+      "previous_model_sha256": "6e2f558cfbdf08327d484714b7e31d8491f0e44769c5281dc481260c3c821d87",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:11-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:11-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "11-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -149600.0,
+          "jr": 57.9,
+          "jphi": 2028.9,
+          "jz": 42.9
+        },
+        "scales": {
+          "E": 1200.0,
+          "jr": 6.7,
+          "jphi": 76.8,
+          "jz": 31.0
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:12-GI",
+      "previous_model_sha256": "a48454595c533f6d8417ab5b3057379d20a39577c59093934ee4cd40d0935dc9",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:12-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:12-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "12-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -133800.0,
+          "jr": 1195.5,
+          "jphi": -244.1,
+          "jz": 683.1
+        },
+        "scales": {
+          "E": 3900.0,
+          "jr": 94.2,
+          "jphi": 170.4,
+          "jz": 72.5
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:13-GI",
+      "previous_model_sha256": "d56e2b0452c2ca5775ae554146f2e0b46a2aa8e3a9ea746970784334829a2848",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:13-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:13-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "13-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -178900.0,
+          "jr": 491.5,
+          "jphi": 96.7,
+          "jz": 232.5
+        },
+        "scales": {
+          "E": 2400.0,
+          "jr": 23.2,
+          "jphi": 93.2,
+          "jz": 23.1
+        },
+        "n_reference": 4,
+        "n_members": 4,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:14-GI",
+      "previous_model_sha256": "d78a92a9c596fe2d9c10b339f2d283bbd14c01094dbaf5f2ddc99d1b63cc5221",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:14-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:14-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "14-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -144900.0,
+          "jr": 1234.7,
+          "jphi": -322.1,
+          "jz": 97.5
+        },
+        "scales": {
+          "E": 3800.0,
+          "jr": 85.5,
+          "jphi": 70.6,
+          "jz": 24.0
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:15-GI",
+      "previous_model_sha256": "4251b1edb91e67887172fe06abb71ccf2ff8548ceb059ea336b9898cca1165eb",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:15-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:15-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "15-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -188100.0,
+          "jr": 306.6,
+          "jphi": 405.4,
+          "jz": 90.8
+        },
+        "scales": {
+          "E": 2000.0,
+          "jr": 22.9,
+          "jphi": 39.8,
+          "jz": 30.8
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_I:16-GI",
+      "previous_model_sha256": "8085241a8d5143a2547e50a8abe206b4c70ba0f34a5bd9bf1e1369f54e71408d",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_I:16-GI",
+        "group_uid": "Zepeda2023:yoon_beers_I:16-GI",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_I",
+        "display_name": "16-GI",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -166900.0,
+          "jr": 614.9,
+          "jphi": 299.5,
+          "jz": 204.5
+        },
+        "scales": {
+          "E": 3700.0,
+          "jr": 18.2,
+          "jphi": 155.8,
+          "jz": 13.2
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 14 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table14",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct14_mrt.txt",
+        "source_sha256": "a080c754b49dff148b0e966f0cfaff9987e50e2d76ac81c57f80dbb7c8455d49",
+        "cds_source_table": "table14",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:1-GII",
+      "previous_model_sha256": "1644ab1ab3d75d3506168bcb6f7a900731224991f1602ec5c58b048d9e02aa6f",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:1-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:1-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "1-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -175400.0,
+          "jr": 230.6,
+          "jphi": 587.7,
+          "jz": 262.0
+        },
+        "scales": {
+          "E": 6900.000000000001,
+          "jr": 95.1,
+          "jphi": 66.3,
+          "jz": 97.0
+        },
+        "n_reference": 10,
+        "n_members": 9,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。 群汇总 N=10，成员表记录数=9，不一致保留；成员身份记录未改。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": true,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:2-GII",
+      "previous_model_sha256": "32af69f00f24b8a97872c03b89375b4353b7376eb50e5d7e2a9b739396ec0a41",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:2-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:2-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "2-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -169100.0,
+          "jr": 309.5,
+          "jphi": -323.5,
+          "jz": 641.9
+        },
+        "scales": {
+          "E": 9300.0,
+          "jr": 69.3,
+          "jphi": 242.8,
+          "jz": 37.9
+        },
+        "n_reference": 8,
+        "n_members": 8,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:3-GII",
+      "previous_model_sha256": "f7ae5fd4d7ee9ec6f60fde17ce72d1fab5c390c8760638da4fe105cd0cac2483",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:3-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:3-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "3-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -177100.0,
+          "jr": 406.1,
+          "jphi": 542.0,
+          "jz": 63.7
+        },
+        "scales": {
+          "E": 2000.0,
+          "jr": 23.0,
+          "jphi": 85.1,
+          "jz": 42.9
+        },
+        "n_reference": 4,
+        "n_members": 7,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。 群汇总 N=4，成员表记录数=7，不一致保留；成员身份记录未改。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": true,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:4-GII",
+      "previous_model_sha256": "1d9bf2d6089d2c261fd8444980b7acabdd336cd8254ad6497736f9a8ef3f3236",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:4-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:4-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "4-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -172800.0,
+          "jr": 613.8,
+          "jphi": 354.4,
+          "jz": 66.7
+        },
+        "scales": {
+          "E": 2100.0,
+          "jr": 71.6,
+          "jphi": 41.1,
+          "jz": 68.7
+        },
+        "n_reference": 4,
+        "n_members": 6,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。 群汇总 N=4，成员表记录数=6，不一致保留；成员身份记录未改。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": true,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:5-GII",
+      "previous_model_sha256": "192ad80b270cc31eb7462a9e640a970e8314ee10f18a41fa3eacd8481b448e34",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:5-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:5-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "5-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -164900.0,
+          "jr": 76.3,
+          "jphi": 1314.0,
+          "jz": 80.8
+        },
+        "scales": {
+          "E": 899.9999999999999,
+          "jr": 59.8,
+          "jphi": 65.5,
+          "jz": 33.5
+        },
+        "n_reference": 4,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。 群汇总 N=4，成员表记录数=3，不一致保留；成员身份记录未改。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": true,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:6-GII",
+      "previous_model_sha256": "1b1e373555ff53b8259a22a3a1f14a173f20dd0226953c7bd9fee234c759a621",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:6-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:6-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "6-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -182900.0,
+          "jr": 569.7,
+          "jphi": 146.3,
+          "jz": 46.6
+        },
+        "scales": {
+          "E": 1200.0,
+          "jr": 40.9,
+          "jphi": 58.8,
+          "jz": 19.7
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:7-GII",
+      "previous_model_sha256": "47ce8d4af5cc62142ff18aa9895420b5b9bf60a8ee288ac62393ecab6198580b",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:7-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:7-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "7-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -160000.0,
+          "jr": 775.0,
+          "jphi": 425.4,
+          "jz": 102.9
+        },
+        "scales": {
+          "E": 4400.0,
+          "jr": 46.8,
+          "jphi": 29.4,
+          "jz": 42.3
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:8-GII",
+      "previous_model_sha256": "3ab0c3f89b4177b7c3d987f00d6a70c63a437fb72d8512301f8bae58cb0b82d8",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:8-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:8-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "8-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -159500.0,
+          "jr": 343.9,
+          "jphi": 1182.7,
+          "jz": 66.3
+        },
+        "scales": {
+          "E": 2800.0,
+          "jr": 40.6,
+          "jphi": 114.6,
+          "jz": 47.9
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    },
+    {
+      "group_key": "Zepeda2023:yoon_beers_II:9-GII",
+      "previous_model_sha256": "da21a98eb28602f4dc4dc667f97a02a4ab917cedfee5450dcf0ae62cec944003",
+      "model": {
+        "group_key": "Zepeda2023:yoon_beers_II:9-GII",
+        "group_uid": "Zepeda2023:yoon_beers_II:9-GII",
+        "kind": "dtg",
+        "catalogue_id": "Zepeda2023",
+        "grouping_version": "yoon_beers_II",
+        "display_name": "9-GII",
+        "substructure": "",
+        "reference": "Zepeda et al. (2023) ApJ 947, 23",
+        "reference_url": "https://doi.org/10.3847/1538-4357/acbbcc",
+        "source_url": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/947/23",
+        "reference_profile_id": "shank_mw2017_8249",
+        "fields": [
+          "jr",
+          "jphi",
+          "jz"
+        ],
+        "center": {
+          "E": -147500.0,
+          "jr": 396.7,
+          "jphi": 610.2,
+          "jz": 902.0
+        },
+        "scales": {
+          "E": 3500.0000000000005,
+          "jr": 94.2,
+          "jphi": 185.1,
+          "jz": 52.5
+        },
+        "n_reference": 3,
+        "n_members": 3,
+        "n_missing_reference": null,
+        "status": "ready",
+        "notes": "采用 Zepeda et al. (2023) Table 17 的群均值及文献弥散；正文 Table 5 引文明确称其为 mean values and associated dispersions。未将 e_J 字段解释为均值标准误，未宣称为去除测量误差后的内禀弥散。公开逐星表按成员星名重建的统计与群汇总不一致，已停止用该重建值定义选框。",
+        "source_table": "table17",
+        "units": {
+          "E": "(km/s)^2",
+          "jr": "kpc km/s",
+          "jphi": "kpc km/s",
+          "jz": "kpc km/s"
+        },
+        "source_columns": {
+          "E": {
+            "column": "E",
+            "dispersion_column": "e_E",
+            "factor": 100000.0
+          },
+          "jr": {
+            "column": "Jr",
+            "dispersion_column": "e_Jr",
+            "factor": 1.0
+          },
+          "jphi": {
+            "column": "Jphi",
+            "dispersion_column": "e_Jphi",
+            "factor": 1.0
+          },
+          "jz": {
+            "column": "Jz",
+            "dispersion_column": "e_Jz",
+            "factor": 1.0
+          }
+        },
+        "source_file": "dtg_catalogs/raw/Zepeda2023/apjacbbcct17_mrt.txt",
+        "source_sha256": "fe0594b72897ca987a4734e06c55c93921c760ae0594bbff42da9108055e7106",
+        "cds_source_table": "table17",
+        "reference_basis": "published_group_summary",
+        "center_estimator": "published_mean",
+        "scale_estimator": "published_group_dispersion",
+        "member_count_conflict": false,
+        "reconstruction_status": "inconsistent_with_published_group_summary_not_used"
+      }
+    }
+  ]
+}

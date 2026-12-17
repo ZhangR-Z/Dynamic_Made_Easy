@@ -1,0 +1,13 @@
+{
+  "dyn_agama_MC.py": "b6e08a678c0ac8f8e6fa9aeb7d95a7af32dc55f60bbcd241659cfd98cc7e9842",
+  "Action_agama_MC.py": "fdb4c774152679bea004a35e95cdbfba81d76668032e85f75e2e8729a4654e13",
+  "Eaction_agama.py": "ab9e4e9e6fe9966fbcba0589524d851ace363ff27dceed785e89ef4c780ddfe1",
+  "codeparts/cal_uvw.py": "10a638ba0869f41f52698f64ee64dcca426d07251227e3dc194ea971b1423c99",
+  "codeparts/cal_vlosvlvb.py": "64d66826196f41350a84c894596b16a308dc897489dc2aac78a71df605e6ed41",
+  "codeparts/cal_xyz.py": "17f668596cf191f887499e9a9a76cb5dc4bf65868853c35b26d930cf973cef1d",
+  "codeparts/cal_L.py": "367c3c030b5d294168745a8d6a7fb7a613c4a5d21f4e494bf8c48fc44ef8b0e5",
+  "codeparts/cal_vRvphivrvtheta.py": "688ed4fe23cf4731cd1d62a4ae92ea03eecf9c89ec28de209bc3862aee0d742a",
+  "codeparts/cal_rapoper_agama.py": "4b923697a093848218284ec9b7904b4f791a54a72244e427530886dbbbb1aa50",
+  "codeparts/cal_orbit_agama.py": "97c5e919df406acd6f852aceaa3cb28112dfee5eb51b2652cb14ba4ac8420f26",
+  "codeparts/cal_orbit_EJ.py": "5685f04d781fde6bdf8396c7180441703b3b0965dc611e6ba7cad29025bc4c70"
+}

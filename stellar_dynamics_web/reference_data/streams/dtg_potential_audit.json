@@ -1,0 +1,709 @@
+{
+  "evidence": [
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            428,
+            434,
+            435,
+            440,
+            715
+          ],
+          "file": "dtg_catalogs/tmp/Shank2022_ApJ926_publisher.txt",
+          "sha256": "39ad31e5118b24b5e319a23bcb7096b055c2b1ee546dfb7bad965d23b856f95f"
+        }
+      ],
+      "paper_id": "Shank2022_ApJ926"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            392,
+            1270
+          ],
+          "file": "dtg_catalogs/tmp/Shank2022_ApJS261_publisher.txt",
+          "sha256": "6a4015a3f6d67e5c9bf57341d07065a8a8374110a0f57c49cf0aa433a880cf84"
+        }
+      ],
+      "paper_id": "Shank2022_ApJS261"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            237,
+            567,
+            1474
+          ],
+          "file": "dtg_catalogs/tmp/Gudin2021_paper.txt",
+          "sha256": "a53c8344c1fb1fd87664e1337df9723677fb67b132a201b1d64c1ee0856cdffb"
+        },
+        {
+          "evidence_lines": [
+            511,
+            597
+          ],
+          "file": "dtg_catalogs/tmp/Gudin2021_publisher.txt",
+          "sha256": "0d5b4acdd7c72588efab81c089c67303a0f09c1a93c92b24b93b39d15d3ea08d"
+        }
+      ],
+      "paper_id": "Gudin2021"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            475,
+            2299
+          ],
+          "file": "dtg_catalogs/tmp/Shank2023_publisher.txt",
+          "sha256": "d1109c0f0f5d29fc012c88a955638e7b7cb7d301b6a45b49ea677140b1da2f43"
+        }
+      ],
+      "paper_id": "Shank2023"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            290,
+            936,
+            1263,
+            1373
+          ],
+          "file": "dtg_catalogs/tmp/Hattori2023_paper.txt",
+          "sha256": "757604373c108820179e0d96923146e8e2904e8f1e3b7fa9bda62fc3a67b9f75"
+        },
+        {
+          "evidence_lines": [
+            467,
+            1263,
+            1350
+          ],
+          "file": "dtg_catalogs/tmp/Hattori2023_publisher.txt",
+          "sha256": "6e5b75b8f351a2a91eccc778fd4541d01a38e4e0b18fc3e85100a9e46d298419"
+        },
+        {
+          "evidence_lines": [
+            666,
+            1248,
+            1944
+          ],
+          "file": "dtg_catalogs/processed/source_attachments/Hattori2023/main.tex",
+          "sha256": "781847caca38b5b00b6a71616a8a86e1b7f9229ee62fcfb55a4a4f99a4a7d638"
+        }
+      ],
+      "paper_id": "Hattori2023"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            480,
+            1793
+          ],
+          "file": "dtg_catalogs/tmp/Zepeda2023_publisher.txt",
+          "sha256": "cfddeed832dca4bfbf629db59e9c8d725bdac66a553d61c90754a973e6784fae"
+        }
+      ],
+      "paper_id": "Zepeda2023"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            235,
+            354,
+            949,
+            1110,
+            1217
+          ],
+          "file": "dtg_catalogs/tmp/Lovdal2022_paper.txt",
+          "sha256": "8d330942664f39689edf9399f30767fb20e2a62a23472edc27b3a27cf669d317"
+        }
+      ],
+      "paper_id": "Lovdal2022"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            183,
+            185,
+            208,
+            209,
+            588
+          ],
+          "file": "dtg_catalogs/tmp/Dodd2023_paper.txt",
+          "sha256": "0eabbe91b849b5e2490f719fe6649751f0cf37489071e7c7b20fd49ef9632740"
+        }
+      ],
+      "paper_id": "Dodd2023"
+    },
+    {
+      "files": [],
+      "paper_id": "Zhang2024",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "recommended_strategy": "Use the reference conditions of Zhang et al. (2024) and the LR reference boxes from Zhang2024 (priv. comm.). Reuse the same observational MC rows."
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            213,
+            961,
+            1008
+          ],
+          "file": "dtg_catalogs/tmp/Yuan2020_paper.txt",
+          "sha256": "a9afea82284212465c2ea3d2e381cf8a77520b6fd2277cb96df97f7307d814f6"
+        },
+        {
+          "evidence_lines": [
+            326,
+            332,
+            2258
+          ],
+          "file": "dtg_catalogs/tmp/Yuan2020_publisher.txt",
+          "sha256": "9434a8700b0147a26e77364cc0a72c0e9bff18146cacbd5687981bd4ad005591"
+        }
+      ],
+      "paper_id": "Yuan2020"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            378,
+            1337,
+            5296,
+            5405,
+            7143
+          ],
+          "file": "dtg_catalogs/tmp/Limberg2021_paper.txt",
+          "sha256": "91bac6d37d587a4e9801d3fddbd304fa0a6bdacc692e8e165a24170473de5ca5"
+        },
+        {
+          "evidence_lines": [
+            431,
+            436
+          ],
+          "file": "dtg_catalogs/tmp/Limberg2021_publisher.txt",
+          "sha256": "a4a19016b39fbeea95351b82fa6d22e74cf59c6c4fbabfea0a78cb4f723d0fd4"
+        },
+        {
+          "evidence_lines": [
+            183,
+            192,
+            3822,
+            3909,
+            5343
+          ],
+          "file": "dtg_catalogs/processed/source_attachments/Limberg2021/sample.tex",
+          "sha256": "314687ebfd7b354af128f758a51941a1c359e7721020a277daba01a019f1c53a"
+        }
+      ],
+      "paper_id": "Limberg2021"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            88,
+            90,
+            92,
+            889
+          ],
+          "file": "dtg_catalogs/tmp/Ye2024_paper.txt",
+          "sha256": "2fd7de8327ecd25d14a321941bec415e483a3fb3b0705cec3b26c27be70ab862"
+        },
+        {
+          "evidence_lines": [
+            171
+          ],
+          "file": "dtg_catalogs/processed/source_attachments/Ye2024/yds.tex",
+          "sha256": "b38b2dc5fb291e4fd6e67dd07f2b7a6d8527192b0041d7f86f7ecab2690c48d7"
+        }
+      ],
+      "paper_id": "Ye2024"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            206,
+            207,
+            554,
+            609,
+            679,
+            690,
+            790
+          ],
+          "file": "dtg_catalogs/tmp/Myeong2018_paper.txt",
+          "sha256": "659d6b912b054f32cee97ac0436d875bee3eccc4eb2682e2b3ceb3aa695c9e4a"
+        },
+        {
+          "evidence_lines": [
+            499,
+            632,
+            1093
+          ],
+          "file": "dtg_catalogs/processed/source_attachments/Myeong2018/shards8.tex",
+          "sha256": "f603500249d4802d46f6aeaabceec9f7f7ef5f3eb20c1d979e200c98eb022456"
+        }
+      ],
+      "paper_id": "Myeong2018"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            213
+          ],
+          "file": "dtg_catalogs/tmp/Roederer2018_paper.txt",
+          "sha256": "db4c11102b791987e05901cc9117a9474d39971ea551cc7c2cb601837f4133c6"
+        },
+        {
+          "evidence_lines": [
+            1652
+          ],
+          "file": "dtg_catalogs/tmp/Roederer2018_publisher.txt",
+          "sha256": "342cb2839444ff5ceab7479e838fae94c0d90d8f689785cdef9fc4bdc35f6f53"
+        }
+      ],
+      "paper_id": "Roederer2018"
+    },
+    {
+      "files": [
+        {
+          "evidence_lines": [
+            605,
+            619,
+            622,
+            1173
+          ],
+          "file": "dtg_catalogs/tmp/CabreraGarcia2024_paper.txt",
+          "sha256": "c3b30c539b055bfd87f1b10f4524cbcd64145b7a2e3b1cefccebe0d20f17add6"
+        },
+        {
+          "evidence_lines": [
+            415,
+            417
+          ],
+          "file": "dtg_catalogs/processed/source_attachments/CabreraGarcia2024/RRLGaiaDR3_halo_new.tex",
+          "sha256": "fe25023bc6aeef2f255cab43d128abf1c3a6384a5d601fc96a9f3de4522b49c8"
+        }
+      ],
+      "paper_id": "CabreraGarcia2024"
+    },
+    {
+      "files": [],
+      "paper_id": "Xie2026"
+    },
+    {
+      "files": [],
+      "paper_id": "Kushniruk2026"
+    }
+  ],
+  "papers": [
+    {
+      "R0": 8.249,
+      "action_convention": "Jphi=-Lz; prograde Jphi>0",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "doi": "10.3847/1538-4357/ac409a",
+      "energy_zero_status": "not_independently_verified",
+      "enough_for_current_supported_fields": true,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Shank2022_ApJ926_publisher.txt\", \"sha256\": \"39ad31e5118b24b5e319a23bcb7096b055c2b1ee546dfb7bad965d23b856f95f\", \"evidence_lines\": [428, 434, 435, 440, 715]}]",
+      "missing_information": "当前已支持原参考条件下的目标MC比较；Shank系列能量零点未独立核实时只比较三动作量。若将全部成员改算到统一的新势，仍需成员采用6D及误差。",
+      "paper_id": "Shank2022_ApJ926",
+      "potential": "McMillan2017 MW2017 axisymmetric, AGAMA",
+      "published_conditions": "{\"potential\": \"McMillan2017 MW2017 axisymmetric, AGAMA\", \"solar_position_kpc\": [-8.249, 0, 0], \"solar_total_velocity_km_s\": [11.1, 250.7, 7.25], \"solar_source\": \"Gravity Collaboration2020; Reid & Brunthaler2020; Schönrich2010; paper section3\", \"action_convention\": \"Jphi=-Lz; prograde Jphi>0\", \"orbit_settings\": \"paper: 100 Gyr integration, 1 Myr sampling; 1000 uncertainty draws; published means/std; not run here\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Shank et al. 2022",
+      "reference_profile_id": "shank_mw2017_8249",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2022ApJ...926...26S",
+      "review_status": "primary_text_and_existing_runtime_verification",
+      "solar_U": 11.1,
+      "solar_V_total": 250.7,
+      "solar_W": 7.25,
+      "z0": 0.0
+    },
+    {
+      "R0": 8.249,
+      "action_convention": "prograde Jphi>0",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "doi": "10.3847/1538-4365/ac680c",
+      "energy_zero_status": "not_independently_verified",
+      "enough_for_current_supported_fields": true,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Shank2022_ApJS261_publisher.txt\", \"sha256\": \"6a4015a3f6d67e5c9bf57341d07065a8a8374110a0f57c49cf0aa433a880cf84\", \"evidence_lines\": [392, 1270]}]",
+      "missing_information": "当前已支持原参考条件下的目标MC比较；Shank系列能量零点未独立核实时只比较三动作量。若将全部成员改算到统一的新势，仍需成员采用6D及误差。",
+      "paper_id": "Shank2022_ApJS261",
+      "potential": "McMillan2017 MW2017, AGAMA",
+      "published_conditions": "{\"potential\": \"McMillan2017 MW2017, AGAMA\", \"solar_position_kpc\": [-8.249, 0, 0], \"solar_total_velocity_km_s\": [11.1, 250.7, 7.25], \"action_convention\": \"prograde Jphi>0\", \"solar_source\": \"paper dynamics section; Gravity Collaboration2020, Reid & Brunthaler2020, Schönrich2010\", \"distance\": \"StarHorse when adopted refDist says STARHORSE, otherwise published Bailer-Jones; never average\", \"rv\": \"RAVE DR6 RVR, note13\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Shank et al. 2022",
+      "reference_profile_id": "shank_mw2017_8249",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2022ApJS..261...19S",
+      "review_status": "primary_text_and_existing_runtime_verification",
+      "solar_U": 11.1,
+      "solar_V_total": 250.7,
+      "solar_W": 7.25,
+      "z0": 0.0
+    },
+    {
+      "R0": null,
+      "action_convention": "prograde Vphi>0; individual dynamics columns retain original units including 10^3 action scaling",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-4357/abd7ed",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Gudin2021_paper.txt\", \"sha256\": \"a53c8344c1fb1fd87664e1337df9723677fb67b132a201b1d64c1ee0856cdffb\", \"evidence_lines\": [237, 567, 1474]}, {\"file\": \"dtg_catalogs/tmp/Gudin2021_publisher.txt\", \"sha256\": \"0d5b4acdd7c72588efab81c089c67303a0f09c1a93c92b24b93b39d15d3ea08d\", \"evidence_lines\": [511, 597]}]",
+      "missing_information": "完整太阳位置和总速度约定；原表未给出的 RV 误差；成员采用距离/6D及误差；确认动作量10^3单位和能量零点。",
+      "paper_id": "Gudin2021",
+      "potential": "McMillan2017 MW2017 axisymmetric, AGAMA; paper section3",
+      "published_conditions": "{\"potential\": \"McMillan2017 MW2017 axisymmetric, AGAMA; paper section3\", \"solar_position_kpc\": null, \"solar_velocity_km_s\": null, \"unverified\": \"太阳数值在已取得的说明中尚未单独核实，不沿用其他论文默认值。\", \"action_convention\": \"prograde Vphi>0; individual dynamics columns retain original units including 10^3 action scaling\", \"distance\": \"StarHorse fractional uncertainty <=0.3 preferred; otherwise published Gaia DR2 +0.05 mas corrected inverse parallax; no new inversion here\", \"rv\": \"Original Table2 RVel/ref code; RV errors not supplied\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Gudin et al. 2021",
+      "reference_profile_id": "Gudin2021_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...908...79G",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.249,
+      "action_convention": "prograde Jphi>0",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "doi": "10.3847/1538-4357/aca322",
+      "energy_zero_status": "not_independently_verified",
+      "enough_for_current_supported_fields": true,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Shank2023_publisher.txt\", \"sha256\": \"d1109c0f0f5d29fc012c88a955638e7b7cb7d301b6a45b49ea677140b1da2f43\", \"evidence_lines\": [475, 2299]}]",
+      "missing_information": "当前已支持原参考条件下的目标MC比较；Shank系列能量零点未独立核实时只比较三动作量。若将全部成员改算到统一的新势，仍需成员采用6D及误差。",
+      "paper_id": "Shank2023",
+      "potential": "McMillan2017 MW2017, AGAMA",
+      "published_conditions": "{\"potential\": \"McMillan2017 MW2017, AGAMA\", \"solar_position_kpc\": [-8.249, 0, 0], \"solar_total_velocity_km_s\": [11.1, 250.7, 7.25], \"action_convention\": \"prograde Jphi>0\", \"distance\": \"refDist chooses StarHorse/BJ/Gaia; publisher note11 Gaia branch uses raw inverse column Dist, not Dist-c\", \"rv\": \"Table13 RV preferred then RVG; exact RV product release of EDR3-labelled Gaia column unverified\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Shank et al. 2023",
+      "reference_profile_id": "shank_mw2017_8249",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...943...23S",
+      "review_status": "primary_text_and_existing_runtime_verification",
+      "solar_U": 11.1,
+      "solar_V_total": 250.7,
+      "solar_W": 7.25,
+      "z0": 0.0
+    },
+    {
+      "R0": null,
+      "action_convention": "Jphi=R*vphi; prograde Jphi<0",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-4357/acb93b",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Hattori2023_paper.txt\", \"sha256\": \"757604373c108820179e0d96923146e8e2904e8f1e3b7fa9bda62fc3a67b9f75\", \"evidence_lines\": [290, 936, 1263, 1373]}, {\"file\": \"dtg_catalogs/tmp/Hattori2023_publisher.txt\", \"sha256\": \"6e5b75b8f351a2a91eccc778fd4541d01a38e4e0b18fc3e85100a9e46d298419\", \"evidence_lines\": [467, 1263, 1350]}, {\"file\": \"dtg_catalogs/processed/source_attachments/Hattori2023/main.tex\", \"sha256\": \"781847caca38b5b00b6a71616a8a86e1b7f9229ee62fcfb55a4a4f99a4a7d638\", \"evidence_lines\": [666, 1248, 1944]}]",
+      "missing_information": "引用 Hattori2021 的完整太阳速度/坐标定义；未经过 greedy optimistic 聚类挑选的原始6D及误差或作者完整映射算法；原文最优实现不能冒称无条件观测后验。",
+      "paper_id": "Hattori2023",
+      "potential": "McMillan2017, AGAMA",
+      "published_conditions": "{\"potential\": \"McMillan2017, AGAMA\", \"solar_position_kpc\": [-8.178, 0, 0], \"solar_velocity_km_s\": null, \"solar_source\": \"paper section4 refers to Hattori2021 for full velocity convention; Figure4 gives solar position\", \"action_convention\": \"Jphi=R*vphi; prograde Jphi<0\", \"observation_caveat\": \"published x,y,z,Vx,Vy,Vz and actions are greedy optimistic clustering-selected realizations, not unconditioned observations\", \"repository\": \"oknakfm/GOC commit 23adebb788e3c1ad771d1a88a48f99277150caa2 contains synthetic simulations, excluded from member observations\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Hattori, Okuno & Roederer 2023",
+      "reference_profile_id": "Hattori2023_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...946...48H",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.249,
+      "action_convention": "prograde Jphi>0",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "doi": "10.3847/1538-4357/acbbcc",
+      "energy_zero_status": "not_independently_verified",
+      "enough_for_current_supported_fields": true,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Zepeda2023_publisher.txt\", \"sha256\": \"cfddeed832dca4bfbf629db59e9c8d725bdac66a553d61c90754a973e6784fae\", \"evidence_lines\": [480, 1793]}]",
+      "missing_information": "当前已支持原参考条件下的目标MC比较；Shank系列能量零点未独立核实时只比较三动作量。若将全部成员改算到统一的新势，仍需成员采用6D及误差。",
+      "paper_id": "Zepeda2023",
+      "potential": "McMillan2017 MW2017, AGAMA",
+      "published_conditions": "{\"potential\": \"McMillan2017 MW2017, AGAMA\", \"solar_position_kpc\": [-8.249, 0, 0], \"solar_total_velocity_km_s\": [11.1, 250.7, 7.25], \"action_convention\": \"prograde Jphi>0\", \"distance\": \"r_Dist explicitly selects original catalogue distance; no distance combination\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Zepeda et al. 2023",
+      "reference_profile_id": "shank_mw2017_8249",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2023ApJ...947...23Z",
+      "review_status": "primary_text_and_existing_runtime_verification",
+      "solar_U": 11.1,
+      "solar_V_total": 250.7,
+      "solar_W": 7.25,
+      "z0": 0.0
+    },
+    {
+      "R0": 8.2,
+      "action_convention": "Lz positive prograde; Lperp=sqrt(Lx^2+Ly^2)",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1051/0004-6361/202243060",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Lovdal2022_paper.txt\", \"sha256\": \"8d330942664f39689edf9399f30767fb20e2a62a23472edc27b3a27cf669d317\", \"evidence_lines\": [235, 354, 949, 1110, 1217]}]",
+      "missing_information": "z0/完整坐标变换；NFW质量定义与势文件/能量零点；scaled (E,Lperp,Lz) 的缩放、原始群映射；完整6D与误差。",
+      "paper_id": "Lovdal2022",
+      "potential": "Miyamoto-Nagai disk a=6.5 b=0.26 kpc M=9.3e10 Msun; Hernquist bulge c=0.7 kpc M=3e10 Msun; NFW rs=21.5 kpc c=12 Mhalo=1e12 Msun",
+      "published_conditions": "{\"potential\": \"Miyamoto-Nagai disk a=6.5 b=0.26 kpc M=9.3e10 Msun; Hernquist bulge c=0.7 kpc M=3e10 Msun; NFW rs=21.5 kpc c=12 Mhalo=1e12 Msun\", \"R0_kpc\": 8.2, \"z0_kpc\": null, \"VLSR_km_s\": 232.0, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"source\": \"paper section2; Schönrich2010 solar peculiar velocity\", \"coordinates\": \"source table2 x,y,z are heliocentric Cartesian positions, not Galactocentric\", \"angular_momentum\": \"Lz positive prograde; Lperp=sqrt(Lx^2+Ly^2)\", \"group_covariance\": \"table1 mu0/mu1/mu2 and covariance describe SCALED clustering coordinates (E,Lperp,Lz), not a physical E/actions covariance\", \"quality\": \"section4.1 explicitly excludes label67; all original labels retained and flagged\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Lövdal et al. 2022",
+      "reference_profile_id": "Lovdal2022_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2022A&A...665A..57L",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.2,
+      "action_convention": "Lz positive prograde",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1051/0004-6361/202244546",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Dodd2023_paper.txt\", \"sha256\": \"0eabbe91b849b5e2490f719fe6649751f0cf37489071e7c7b20fd49ef9632740\", \"evidence_lines\": [183, 185, 208, 209, 588]}]",
+      "missing_information": "同 Lövdal 势的精确实现/零点、z0；原CDS缺失的采用RV及误差；原始聚类缩放和作者最终保留群编号。",
+      "paper_id": "Dodd2023",
+      "potential": "same explicit MN/Hernquist/NFW components as Lovdal2022; not MWPotential2014",
+      "published_conditions": "{\"potential\": \"same explicit MN/Hernquist/NFW components as Lovdal2022; not MWPotential2014\", \"R0_kpc\": 8.2, \"z0_kpc\": null, \"VLSR_km_s\": 232.8, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"source\": \"paper section2-3; McMillan2017 observer R0/VLSR, Schönrich2010 peculiar velocity\", \"coordinates\": \"x/y/z heliocentric; velocities corrected for solar/LSR motion; Source_RA/DE Gaia DR3 J2016\", \"angular_momentum\": \"Lz positive prograde\", \"distance\": \"published Dist; section2 individually corrected Gaia parallax with Lindegren2021 and sigma_sys=0.015 mas\", \"rv\": \"paper Gaia DR3 RVS with error correction per Babusiaux2023; missing in obtained CDS table\", \"quality\": \"91 clusters in catalogue, 89 after rejecting two suspect RV clusters; IDs67/86 inferred from absent original hierarchy, not explicitly named in text\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Dodd et al. 2023",
+      "reference_profile_id": "Dodd2023_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2023A&A...670L...2D",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.21,
+      "action_convention": "Local LR bulk sign convention jphi=-Lz, but 49 rows differ by >0.1 kpc km/s; source estimators/versions need verification. Both original columns retained; no forced equality.",
+      "current_runtime_comparable": true,
+      "current_status": "ready",
+      "doi": "10.3847/1538-4357/ad31a6",
+      "energy_zero_status": "two_source_6D_probes_consistent_with_same_potential",
+      "enough_for_current_supported_fields": true,
+      "evidence": "[]",
+      "missing_information": "当前已支持原参考条件下的目标MC比较；Shank系列能量零点未独立核实时只比较三动作量。若将全部成员改算到统一的新势，仍需成员采用6D及误差。",
+      "paper_id": "Zhang2024",
+      "potential": "McMillan2017, AGAMA; raw local tables retained",
+      "published_conditions": "{\"potential\": \"McMillan2017, AGAMA; raw local tables retained\", \"solar_position_kpc\": null, \"solar_velocity_km_s\": null, \"context_status\": \"本次未从正式原文独立核实全部太阳参数；不借用网页当前参数。\", \"action_convention\": \"Local LR bulk sign convention jphi=-Lz, but 49 rows differ by >0.1 kpc km/s; source estimators/versions need verification. Both original columns retained; no forced equality.\", \"units\": {\"E\": \"(km/s)^2\", \"jr\": \"kpc km/s\", \"jphi\": \"kpc km/s\", \"jz\": \"kpc km/s\", \"x/y/z\": \"kpc\", \"distance\": \"kpc\", \"rv\": \"km/s\"}, \"distance\": \"HR published readme: Bailer-Jones2021 photogeometric. LR stores original flag_dis; photogeo/xue/blank codes remain literal where version uncertain\", \"rv\": \"HR Subaru; LR adopted rv with original flag_rv retained\", \"chemical_caveat\": \"HR r-II threshold EuFe>1 differs from RPA >0.7; CEMP upper-limit flag3 is not a detection\", \"energy_zero_status\": \"not separately verified\", \"index_caveat\": \"All 286 group member-index arrays do not directly identify row positions in current per-star CSV; explicit per-star group column adopted, counts and HR exact-ID crosswalk separately checked.\"}",
+      "recommended_strategy": "Use the reference conditions of Zhang et al. (2024) and the LR reference boxes from Zhang2024 (priv. comm.). Reuse the same observational MC rows.",
+      "reference": "Zhang et al. 2024",
+      "reference_profile_id": "zhang2024_mcmillan17",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...966..174Z",
+      "review_status": "primary_text_and_existing_runtime_verification",
+      "solar_U": 11.1,
+      "solar_V_total": 245.34,
+      "solar_W": 7.25,
+      "z0": 0.0208
+    },
+    {
+      "R0": null,
+      "action_convention": null,
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-4357/ab6ef7",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Yuan2020_paper.txt\", \"sha256\": \"a9afea82284212465c2ea3d2e381cf8a77520b6fd2277cb96df97f7307d814f6\", \"evidence_lines\": [213, 961, 1008]}, {\"file\": \"dtg_catalogs/tmp/Yuan2020_publisher.txt\", \"sha256\": \"9434a8700b0147a26e77364cc0a72c0e9bff18146cacbd5687981bd4ad005591\", \"evidence_lines\": [326, 332, 2258]}]",
+      "missing_information": "完整太阳位置、势参数/零点；采用的逐星6D与误差及群标签；StarGO变换/单位。只有群μ和σ不能变换到另一个势。",
+      "paper_id": "Yuan2020",
+      "potential": "McMillan2017; paper section3",
+      "published_conditions": "{\"potential\": \"McMillan2017; paper section3\", \"VLSR_km_s\": 232.8, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"solar_position_kpc\": null, \"method\": \"StarGO in (E,Lx,Ly,Lz)-related 4D space; no original SOM or full training mapping obtained\", \"distance\": \"paper adds +0.054 mas to Gaia DR2 parallax; no new distances inferred here\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Yuan et al. 2020",
+      "reference_profile_id": "Yuan2020_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2020ApJ...891...39Y",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.2,
+      "action_convention": "prograde Jphi>0",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-4357/abcb87",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Limberg2021_paper.txt\", \"sha256\": \"91bac6d37d587a4e9801d3fddbd304fa0a6bdacc692e8e165a24170473de5ca5\", \"evidence_lines\": [378, 1337, 5296, 5405, 7143]}, {\"file\": \"dtg_catalogs/tmp/Limberg2021_publisher.txt\", \"sha256\": \"a4a19016b39fbeea95351b82fa6d22e74cf59c6c4fbabfea0a78cb4f723d0fd4\", \"evidence_lines\": [431, 436]}, {\"file\": \"dtg_catalogs/processed/source_attachments/Limberg2021/sample.tex\", \"sha256\": \"314687ebfd7b354af128f758a51941a1c359e7721020a277daba01a019f1c53a\", \"evidence_lines\": [183, 192, 3822, 3909, 5343]}]",
+      "missing_information": "完整太阳位置/坐标转换与势文件零点；逐星采用值和群对应；确认1540预印本与1526 CDS版本差别。",
+      "paper_id": "Limberg2021",
+      "potential": "McMillan2017 axisymmetric, AGAMA; arXiv sections2.3/3",
+      "published_conditions": "{\"potential\": \"McMillan2017 axisymmetric, AGAMA; arXiv sections2.3/3\", \"R0_kpc\": 8.2, \"z0_kpc\": null, \"VLSR_km_s\": 232.8, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"action_convention\": \"prograde Jphi>0\", \"distance\": \"CDS Table6 note2: StarHorse; original adopted Dist used\", \"version_caveat\": \"arXiv final sample1540 differs from CDS final1526; no forced row adjustment\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Limberg et al. 2021",
+      "reference_profile_id": "Limberg2021_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2021ApJ...907...10L",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": null,
+      "action_convention": "prograde Jphi<0 in paper convention",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1093/mnras/stad3860",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Ye2024_paper.txt\", \"sha256\": \"2fd7de8327ecd25d14a321941bec415e483a3fb3b0705cec3b26c27be70ab862\", \"evidence_lines\": [88, 90, 92, 889]}, {\"file\": \"dtg_catalogs/processed/source_attachments/Ye2024/yds.tex\", \"sha256\": \"b38b2dc5fb291e4fd6e67dd07f2b7a6d8527192b0041d7f86f7ecab2690c48d7\", \"evidence_lines\": [171]}]",
+      "missing_information": "正式论文成员—群对应表（用户未确认 VMPtotal.pkl）；galpy ro/vo、精确McMillan实现/零点与动作量计算选项。",
+      "paper_id": "Ye2024",
+      "potential": "McMillan2017 via galpy",
+      "published_conditions": "{\"potential\": \"McMillan2017 via galpy\", \"solar_position_kpc\": [8.2, 0, 0.025], \"VLSR_km_s\": 232.8, \"solar_peculiar_UVW_km_s\": [10, 11, 7], \"action_convention\": \"prograde Jphi<0 in paper convention\", \"source\": \"arXiv2312.07825 v1, yds.tex\", \"members\": \"formal member mapping unavailable; user did not confirm local VMPtotal.pkl\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Ye et al. 2024",
+      "reference_profile_id": "Ye2024_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.9892Y",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": null,
+      "action_convention": null,
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1093/mnras/sty1403",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Myeong2018_paper.txt\", \"sha256\": \"659d6b912b054f32cee97ac0436d875bee3eccc4eb2682e2b3ceb3aa695c9e4a\", \"evidence_lines\": [206, 207, 554, 609, 679, 690, 790]}, {\"file\": \"dtg_catalogs/processed/source_attachments/Myeong2018/shards8.tex\", \"sha256\": \"f603500249d4802d46f6aeaabceec9f7f7ef5f3eb20c1d979e200c98eb022456\", \"evidence_lines\": [499, 632, 1093]}]",
+      "missing_information": "作者电子逐星成员表或完整6D与误差；明确哪些汇总尺度是MAD、哪些是标准差；太阳位置及势/能量零点。",
+      "paper_id": "Myeong2018",
+      "potential": "McMillan2017",
+      "published_conditions": "{\"potential\": \"McMillan2017\", \"VLSR_km_s\": 232.8, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"R0_kpc\": null, \"method\": \"action/energy-space overdensities; TeX tables retain mean, MAD and dispersion separately\", \"member_access\": \"paper explicitly says electronic member tables available from authors\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Myeong et al. 2018",
+      "reference_profile_id": "Myeong2018_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2018MNRAS.478.5449M",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": 8.0,
+      "action_convention": "Vphi positive prograde",
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-3881/aadd9c",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/Roederer2018_paper.txt\", \"sha256\": \"db4c11102b791987e05901cc9117a9474d39971ea551cc7c2cb601837f4133c6\", \"evidence_lines\": [213]}, {\"file\": \"dtg_catalogs/tmp/Roederer2018_publisher.txt\", \"sha256\": \"342cb2839444ff5ceab7479e838fae94c0d90d8f689785cdef9fc4bdc35f6f53\", \"evidence_lines\": [1652]}]",
+      "missing_information": "MWPotential2014精确实现与AGAMA/galpy单位/能量零点交叉验证；原采用6D/距离抽样信息；确认原文量纲和符号。已有太阳参数足够，尚未启用对应运行适配器。",
+      "paper_id": "Roederer2018",
+      "potential": "galpy MWPotential2014 (Bovy2015), Mvir=0.8e12 Msun",
+      "published_conditions": "{\"potential\": \"galpy MWPotential2014 (Bovy2015), Mvir=0.8e12 Msun\", \"R0_kpc\": 8.0, \"z0_kpc\": 0, \"VLSR_km_s\": 220, \"solar_peculiar_UVW_km_s\": [11.1, 12.24, 7.25], \"source\": \"paper section4\", \"angular_momentum\": \"Vphi positive prograde\", \"distance\": \"Bailer-Jones2018 Gaia DR2 posterior; published Dist16/Dist84 are error magnitudes, not percentile endpoints\", \"units\": {\"E\": \"10^3 km^2/s^2; retain source unit\"}, \"groups\": \"eight candidate common-origin groups, 25 members; Table6 visually checked\", \"energy_zero_status\": \"not separately verified\", \"method\": \"AGAMA orbit integration over3 Gyr and Binney2012 actions; MWPotential2014 model (Bovy2015); paper section4\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Roederer, Hattori & Valluri 2018",
+      "reference_profile_id": "Roederer2018_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2018AJ....156..179R",
+      "review_status": "primary_text_rechecked",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": 0
+    },
+    {
+      "R0": 8.249,
+      "action_convention": null,
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1093/mnras/stad3674",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[{\"file\": \"dtg_catalogs/tmp/CabreraGarcia2024_paper.txt\", \"sha256\": \"c3b30c539b055bfd87f1b10f4524cbcd64145b7a2e3b1cefccebe0d20f17add6\", \"evidence_lines\": [605, 619, 622, 1173]}, {\"file\": \"dtg_catalogs/processed/source_attachments/CabreraGarcia2024/RRLGaiaDR3_halo_new.tex\", \"sha256\": \"fe25023bc6aeef2f255cab43d128abf1c3a6384a5d601fc96a9f3de4522b49c8\", \"evidence_lines\": [415, 417]}]",
+      "missing_information": "完整正式版逐星成员与群对应，RR Lyrae采用的系统RV和测距；确认最终版沿用已取得v1的动力学条件。不是缺太阳数值：本轮已在原文脚注找到。",
+      "paper_id": "CabreraGarcia2024",
+      "potential": "McMillan2017, AGAMA; acquired preprint v1 only",
+      "published_conditions": "{\"potential\": \"McMillan2017, AGAMA; acquired preprint v1 only\", \"R0_kpc\": null, \"solar_velocity_km_s\": null, \"distance\": \"RR Lyrae photometric/PLZ distances (Li2023 input catalogue); must retrieve original values\", \"rv\": \"systemic RV required; never replace by arbitrary epoch pulsation RV\", \"version\": \"arXiv2307.09572_v1; one group member stub, ten summary rows; not complete journal version\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Cabrera Garcia et al. 2024",
+      "reference_profile_id": "CabreraGarcia2024_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.8973C",
+      "review_status": "v1_primary_text_section3_footnote2_rechecked; final_publication_not_fully_reproduced",
+      "solar_U": 11.1,
+      "solar_V_total": 250.7,
+      "solar_W": 7.25,
+      "z0": 0.0
+    },
+    {
+      "R0": null,
+      "action_convention": null,
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.3847/1538-4357/ae39c8",
+      "energy_zero_status": "not separately verified",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[]",
+      "missing_information": "本文采用的势/太阳参数/能量零点或其上游计算配置；采用距离和误差；35颗后随样本不代表全部原DTG分布。",
+      "paper_id": "Xie2026",
+      "potential": "original E/actions kept in source CSV; potential/solar convention requires further paper verification",
+      "published_conditions": "{\"potential\": \"original E/actions kept in source CSV; potential/solar convention requires further paper verification\", \"distance\": \"adopted distance not a CSV field; no inverse-parallax substitute introduced\", \"scope\": \"35 high-resolution followup objects in Rg8/Rg9, not complete parent distributions\", \"energy_zero_status\": \"not separately verified\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Xie et al. 2026",
+      "reference_profile_id": "Xie2026_published",
+      "reference_url": "https://doi.org/10.3847/1538-4357/ae39c8",
+      "review_status": "existing_catalogue_context_only; primary dynamics not resolved",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    },
+    {
+      "R0": null,
+      "action_convention": null,
+      "current_runtime_comparable": false,
+      "current_status": "reference_unverified",
+      "doi": "10.1051/0004-6361/202451201",
+      "energy_zero_status": "no energy fields in acquired member-flag table",
+      "enough_for_current_supported_fields": false,
+      "evidence": "[]",
+      "missing_information": "此表是GALAH DR4宏观结构标记，并非独立DTG。若需动力学分布比较，应补GALAH动力学产品的势/太阳配置和逐星6D；不能直接改成DTG 3σ框。",
+      "paper_id": "Kushniruk2026",
+      "potential": "GALAH DR4 dynamics context; model/solar settings not independently standardized in this task",
+      "published_conditions": "{\"potential\": \"GALAH DR4 dynamics context; model/solar settings not independently standardized in this task\", \"scope\": \"four macrostructure flags, not independent DTGs; Gaia DR3 and GALAH DR4 identifiers only in acquired table\", \"energy_zero_status\": \"no energy fields in acquired member-flag table\"}",
+      "recommended_strategy": "Recompute identical target observation MC in verified native reference conditions; do not transform published group means by a potential-name substitution",
+      "reference": "Kushniruk et al. 2026",
+      "reference_profile_id": "Kushniruk2026_published",
+      "reference_url": "https://ui.adsabs.harvard.edu/abs/2026A&A...709A..69K",
+      "review_status": "existing_catalogue_context_only; primary dynamics not resolved",
+      "solar_U": null,
+      "solar_V_total": null,
+      "solar_W": null,
+      "z0": null
+    }
+  ],
+  "rules": [
+    "No DTG model or method modified",
+    "Native published frame per comparison, with same observation draws",
+    "A common new potential requires recomputing reference members and target, not converting mu/sigma",
+    "Missing native parameters or raw data block new scores; no guessed defaults"
+  ]
+}

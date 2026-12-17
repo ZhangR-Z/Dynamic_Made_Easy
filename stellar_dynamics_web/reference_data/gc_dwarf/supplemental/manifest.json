@@ -1,0 +1,38 @@
+[
+  {
+    "file": "bh261_kin.txt",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/indivdata/bh261_kin.txt",
+    "sha256": "ccdcf6b075d415ed4cd615bff4ebf5fc9b759420cc6e045b6d4f4f1e70ba5e7b",
+    "retrieved_utc": "2026-12-13T21:14:38.252434+00:00"
+  },
+  {
+    "file": "gran1_kin.txt",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/indivdata/gran1_kin.txt",
+    "sha256": "877a7a5371742982432414737df122aba9357bcd648aed565960d700a95039f8",
+    "retrieved_utc": "2026-12-13T21:14:38.252546+00:00"
+  },
+  {
+    "file": "gran2_kin.txt",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/indivdata/gran2_kin.txt",
+    "sha256": "fb5d81f255d4ecfd4171588772ec7e9e6f18661b49746c99fbe35b8e3ba29733",
+    "retrieved_utc": "2026-12-13T21:14:38.252620+00:00"
+  },
+  {
+    "file": "gran3_kin.txt",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/indivdata/gran3_kin.txt",
+    "sha256": "8ef860c853ea21175621b65f339c9e35889217f07057989f13c85e2dfa1c4b74",
+    "retrieved_utc": "2026-12-13T21:14:38.252693+00:00"
+  },
+  {
+    "file": "rup106_kin.txt",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/newdata/indivdata/rup106_kin.txt",
+    "sha256": "7c7c238737c216306bb722106e7321797f4e1ce72fded026bb9389c1a7a718c3",
+    "retrieved_utc": "2026-12-13T21:14:38.252758+00:00"
+  },
+  {
+    "file": "veldis.html",
+    "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/veldis.html",
+    "sha256": "b1bf703280a33bf4988bbe94e291da1896611623860315e7e71e6c240e5b05de",
+    "retrieved_utc": "2026-12-13T21:14:38.254166+00:00"
+  }
+]

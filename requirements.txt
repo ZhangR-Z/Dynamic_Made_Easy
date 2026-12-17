@@ -1,0 +1,11 @@
+# Python 3.10. Install this file before building the Agama extension.
+numpy==1.23.5
+scipy==1.10.1
+pandas==1.5.3
+astropy==6.1.7
+pyarrow==24.0.0
+matplotlib==3.7.1
+requests==2.34.2
+gaiadr3-zeropoint==0.0.5
+plotly==5.24.1
+streamlit==1.41.1

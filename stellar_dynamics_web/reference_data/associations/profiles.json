@@ -1,0 +1,389 @@
+{
+  "shank_mw2017_8249": {
+    "profile_id": "shank_mw2017_8249",
+    "potential": "McMillan2017",
+    "source_catalogues": [
+      "Shank2022_ApJ926",
+      "Shank2022_ApJS261",
+      "Shank2023",
+      "Zepeda2023"
+    ],
+    "conditions": {
+      "potential": "McMillan2017 MW2017 axisymmetric, AGAMA",
+      "solar_position_kpc": [
+        -8.249,
+        0,
+        0
+      ],
+      "solar_total_velocity_km_s": [
+        11.1,
+        250.7,
+        7.25
+      ],
+      "solar_source": "Gravity Collaboration2020; Reid & Brunthaler2020; Schönrich2010; paper section3",
+      "action_convention": "Jphi=-Lz; prograde Jphi>0",
+      "orbit_settings": "paper: 100 Gyr integration, 1 Myr sampling; 1000 uncertainty draws; published means/std; not run here",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "ready",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient.",
+    "solar": {
+      "R0": 8.249,
+      "z0": 0.0,
+      "U": 11.1,
+      "V": 250.7,
+      "W": 7.25
+    },
+    "potential_name": "McMillan2017",
+    "action_sign": "prograde_positive",
+    "fields_convention": "E_native_Jphi_prograde_positive",
+    "energy_zero_status": "not_independently_verified",
+    "source_section": "Original papers, dynamics section",
+    "energy_zero": "E not used in active fields until independent zero-point verification",
+    "source_verification": "Original papers explicitly provide MW2017/AGAMA and solar position/total velocity; active model uses only three actions."
+  },
+  "Gudin2021_published": {
+    "profile_id": "Gudin2021_published",
+    "potential": "McMillan2017 MW2017 axisymmetric, AGAMA; paper section3",
+    "source_catalogues": [
+      "Gudin2021"
+    ],
+    "conditions": {
+      "potential": "McMillan2017 MW2017 axisymmetric, AGAMA; paper section3",
+      "solar_position_kpc": null,
+      "solar_velocity_km_s": null,
+      "unverified": "太阳数值在已取得的说明中尚未单独核实，不沿用其他论文默认值。",
+      "action_convention": "prograde Vphi>0; individual dynamics columns retain original units including 10^3 action scaling",
+      "distance": "StarHorse fractional uncertainty <=0.3 preferred; otherwise published Gaia DR2 +0.05 mas corrected inverse parallax; no new inversion here",
+      "rv": "Original Table2 RVel/ref code; RV errors not supplied",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Hattori2023_published": {
+    "profile_id": "Hattori2023_published",
+    "potential": "McMillan2017, AGAMA",
+    "source_catalogues": [
+      "Hattori2023"
+    ],
+    "conditions": {
+      "potential": "McMillan2017, AGAMA",
+      "solar_position_kpc": [
+        -8.178,
+        0,
+        0
+      ],
+      "solar_velocity_km_s": null,
+      "solar_source": "paper section4 refers to Hattori2021 for full velocity convention; Figure4 gives solar position",
+      "action_convention": "Jphi=R*vphi; prograde Jphi<0",
+      "observation_caveat": "published x,y,z,Vx,Vy,Vz and actions are greedy optimistic clustering-selected realizations, not unconditioned observations",
+      "repository": "oknakfm/GOC commit 23adebb788e3c1ad771d1a88a48f99277150caa2 contains synthetic simulations, excluded from member observations",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Lovdal2022_published": {
+    "profile_id": "Lovdal2022_published",
+    "potential": "Miyamoto-Nagai disk a=6.5 b=0.26 kpc M=9.3e10 Msun; Hernquist bulge c=0.7 kpc M=3e10 Msun; NFW rs=21.5 kpc c=12 Mhalo=1e12 Msun",
+    "source_catalogues": [
+      "Lovdal2022"
+    ],
+    "conditions": {
+      "potential": "Miyamoto-Nagai disk a=6.5 b=0.26 kpc M=9.3e10 Msun; Hernquist bulge c=0.7 kpc M=3e10 Msun; NFW rs=21.5 kpc c=12 Mhalo=1e12 Msun",
+      "R0_kpc": 8.2,
+      "z0_kpc": null,
+      "VLSR_km_s": 232.0,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "source": "paper section2; Schönrich2010 solar peculiar velocity",
+      "coordinates": "source table2 x,y,z are heliocentric Cartesian positions, not Galactocentric",
+      "angular_momentum": "Lz positive prograde; Lperp=sqrt(Lx^2+Ly^2)",
+      "group_covariance": "table1 mu0/mu1/mu2 and covariance describe SCALED clustering coordinates (E,Lperp,Lz), not a physical E/actions covariance",
+      "quality": "section4.1 explicitly excludes label67; all original labels retained and flagged",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Dodd2023_published": {
+    "profile_id": "Dodd2023_published",
+    "potential": "same explicit MN/Hernquist/NFW components as Lovdal2022; not MWPotential2014",
+    "source_catalogues": [
+      "Dodd2023"
+    ],
+    "conditions": {
+      "potential": "same explicit MN/Hernquist/NFW components as Lovdal2022; not MWPotential2014",
+      "R0_kpc": 8.2,
+      "z0_kpc": null,
+      "VLSR_km_s": 232.8,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "source": "paper section2-3; McMillan2017 observer R0/VLSR, Schönrich2010 peculiar velocity",
+      "coordinates": "x/y/z heliocentric; velocities corrected for solar/LSR motion; Source_RA/DE Gaia DR3 J2016",
+      "angular_momentum": "Lz positive prograde",
+      "distance": "published Dist; section2 individually corrected Gaia parallax with Lindegren2021 and sigma_sys=0.015 mas",
+      "rv": "paper Gaia DR3 RVS with error correction per Babusiaux2023; missing in obtained CDS table",
+      "quality": "91 clusters in catalogue, 89 after rejecting two suspect RV clusters; IDs67/86 inferred from absent original hierarchy, not explicitly named in text",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "zhang2024_mcmillan17": {
+    "profile_id": "zhang2024_mcmillan17",
+    "potential": "McMillan2017",
+    "source_catalogues": [
+      "Zhang2024"
+    ],
+    "conditions": {
+      "potential": "McMillan2017, AGAMA; raw local tables retained",
+      "solar_position_kpc": null,
+      "solar_velocity_km_s": null,
+      "context_status": "本次未从正式原文独立核实全部太阳参数；不借用网页当前参数。",
+      "action_convention": "Local LR bulk sign convention jphi=-Lz, but 49 rows differ by >0.1 kpc km/s; source estimators/versions need verification. Both original columns retained; no forced equality.",
+      "units": {
+        "E": "(km/s)^2",
+        "jr": "kpc km/s",
+        "jphi": "kpc km/s",
+        "jz": "kpc km/s",
+        "x/y/z": "kpc",
+        "distance": "kpc",
+        "rv": "km/s"
+      },
+      "distance": "HR published readme: Bailer-Jones2021 photogeometric. LR stores original flag_dis; photogeo/xue/blank codes remain literal where version uncertain",
+      "rv": "HR Subaru; LR adopted rv with original flag_rv retained",
+      "chemical_caveat": "HR r-II threshold EuFe>1 differs from RPA >0.7; CEMP upper-limit flag3 is not a detection",
+      "energy_zero_status": "not separately verified",
+      "index_caveat": "All 286 group member-index arrays do not directly identify row positions in current per-star CSV; explicit per-star group column adopted, counts and HR exact-ID crosswalk separately checked."
+    },
+    "status": "ready",
+    "notes": "jphi retained directly; 49 original rows differ from -Lz; no forced replacement. Probe values are instantaneous calculations while source values are MC estimators; small differences are retained.",
+    "solar": {
+      "R0": 8.21,
+      "z0": 0.0208,
+      "U": 11.1,
+      "V": 245.34,
+      "W": 7.25
+    },
+    "potential_name": "McMillan2017",
+    "action_sign": "prograde_positive",
+    "fields_convention": "E_native_Jphi_prograde_positive",
+    "energy_zero_status": "two_source_6D_probes_consistent_with_same_potential",
+    "source_section": "Zhang2024 original dynamics section",
+    "energy_zero": "Unshifted local Agama McMillan17.ini; E=Phi+v^2/2; two published 6D probes show no common additive offset",
+    "source_verification": "Original dynamics text and two same-potential position/velocity/action checks; not a full reproduction of source Monte Carlo estimates.",
+    "validation_probes": [
+      {
+        "source_id": "1569100949371226496",
+        "source_row": 4,
+        "source_E": -172832.8938715974,
+        "probe_E": -172834.6122096,
+        "source_J": [
+          344.53398883790186,
+          -777.8753927736592,
+          55.560040564202566
+        ],
+        "probe_J": [
+          344.5491,
+          -777.8266,
+          55.4583
+        ]
+      },
+      {
+        "source_id": "3790940346805699584",
+        "source_row": 21,
+        "source_E": -165902.01331384876,
+        "probe_E": -166143.02213577,
+        "source_J": [
+          150.49634470380943,
+          1172.898435346436,
+          117.49953845820316
+        ],
+        "probe_J": [
+          153.19,
+          1172.6419,
+          116.9744
+        ]
+      }
+    ]
+  },
+  "Yuan2020_published": {
+    "profile_id": "Yuan2020_published",
+    "potential": "McMillan2017; paper section3",
+    "source_catalogues": [
+      "Yuan2020"
+    ],
+    "conditions": {
+      "potential": "McMillan2017; paper section3",
+      "VLSR_km_s": 232.8,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "solar_position_kpc": null,
+      "method": "StarGO in (E,Lx,Ly,Lz)-related 4D space; no original SOM or full training mapping obtained",
+      "distance": "paper adds +0.054 mas to Gaia DR2 parallax; no new distances inferred here",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Limberg2021_published": {
+    "profile_id": "Limberg2021_published",
+    "potential": "McMillan2017 axisymmetric, AGAMA; arXiv sections2.3/3",
+    "source_catalogues": [
+      "Limberg2021"
+    ],
+    "conditions": {
+      "potential": "McMillan2017 axisymmetric, AGAMA; arXiv sections2.3/3",
+      "R0_kpc": 8.2,
+      "z0_kpc": null,
+      "VLSR_km_s": 232.8,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "action_convention": "prograde Jphi>0",
+      "distance": "CDS Table6 note2: StarHorse; original adopted Dist used",
+      "version_caveat": "arXiv final sample1540 differs from CDS final1526; no forced row adjustment",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Ye2024_published": {
+    "profile_id": "Ye2024_published",
+    "potential": "McMillan2017 via galpy",
+    "source_catalogues": [
+      "Ye2024"
+    ],
+    "conditions": {
+      "potential": "McMillan2017 via galpy",
+      "solar_position_kpc": [
+        8.2,
+        0,
+        0.025
+      ],
+      "VLSR_km_s": 232.8,
+      "solar_peculiar_UVW_km_s": [
+        10,
+        11,
+        7
+      ],
+      "action_convention": "prograde Jphi<0 in paper convention",
+      "source": "arXiv2312.07825 v1, yds.tex",
+      "members": "formal member mapping unavailable; user did not confirm local VMPtotal.pkl",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Myeong2018_published": {
+    "profile_id": "Myeong2018_published",
+    "potential": "McMillan2017",
+    "source_catalogues": [
+      "Myeong2018"
+    ],
+    "conditions": {
+      "potential": "McMillan2017",
+      "VLSR_km_s": 232.8,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "R0_kpc": null,
+      "method": "action/energy-space overdensities; TeX tables retain mean, MAD and dispersion separately",
+      "member_access": "paper explicitly says electronic member tables available from authors",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Roederer2018_published": {
+    "profile_id": "Roederer2018_published",
+    "potential": "galpy MWPotential2014 (Bovy2015), Mvir=0.8e12 Msun",
+    "source_catalogues": [
+      "Roederer2018"
+    ],
+    "conditions": {
+      "potential": "galpy MWPotential2014 (Bovy2015), Mvir=0.8e12 Msun",
+      "R0_kpc": 8.0,
+      "z0_kpc": 0,
+      "VLSR_km_s": 220,
+      "solar_peculiar_UVW_km_s": [
+        11.1,
+        12.24,
+        7.25
+      ],
+      "source": "paper section4",
+      "angular_momentum": "Vphi positive prograde",
+      "distance": "Bailer-Jones2018 Gaia DR2 posterior; published Dist16/Dist84 are error magnitudes, not percentile endpoints",
+      "units": {
+        "E": "10^3 km^2/s^2; retain source unit"
+      },
+      "groups": "eight candidate common-origin groups, 25 members; Table6 visually checked",
+      "energy_zero_status": "not separately verified",
+      "method": "AGAMA orbit integration over3 Gyr and Binney2012 actions; MWPotential2014 model (Bovy2015); paper section4"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "CabreraGarcia2024_published": {
+    "profile_id": "CabreraGarcia2024_published",
+    "potential": "McMillan2017, AGAMA; acquired preprint v1 only",
+    "source_catalogues": [
+      "CabreraGarcia2024"
+    ],
+    "conditions": {
+      "potential": "McMillan2017, AGAMA; acquired preprint v1 only",
+      "R0_kpc": null,
+      "solar_velocity_km_s": null,
+      "distance": "RR Lyrae photometric/PLZ distances (Li2023 input catalogue); must retrieve original values",
+      "rv": "systemic RV required; never replace by arbitrary epoch pulsation RV",
+      "version": "arXiv2307.09572_v1; one group member stub, ten summary rows; not complete journal version",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Xie2026_published": {
+    "profile_id": "Xie2026_published",
+    "potential": "original E/actions kept in source CSV; potential/solar convention requires further paper verification",
+    "source_catalogues": [
+      "Xie2026"
+    ],
+    "conditions": {
+      "potential": "original E/actions kept in source CSV; potential/solar convention requires further paper verification",
+      "distance": "adopted distance not a CSV field; no inverse-parallax substitute introduced",
+      "scope": "35 high-resolution followup objects in Rg8/Rg9, not complete parent distributions",
+      "energy_zero_status": "not separately verified"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  },
+  "Kushniruk2026_published": {
+    "profile_id": "Kushniruk2026_published",
+    "potential": "GALAH DR4 dynamics context; model/solar settings not independently standardized in this task",
+    "source_catalogues": [
+      "Kushniruk2026"
+    ],
+    "conditions": {
+      "potential": "GALAH DR4 dynamics context; model/solar settings not independently standardized in this task",
+      "scope": "four macrostructure flags, not independent DTGs; Gaia DR3 and GALAH DR4 identifiers only in acquired table",
+      "energy_zero_status": "no energy fields in acquired member-flag table"
+    },
+    "status": "reference_unverified",
+    "notes": "Model/coordinate conditions must be verified by the runtime adapter; potential name alone is insufficient."
+  }
+}

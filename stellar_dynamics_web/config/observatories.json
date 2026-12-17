@@ -1,0 +1,79 @@
+{
+  "note": "IRAF Observatory Database 名义测站位置；固定快照，运行时不联网下载站点表",
+  "sites": {
+    "BAO": {
+      "aliases": [
+        "Beijing XingLong Observatory"
+      ],
+      "elevation": 950,
+      "elevation_unit": "meter",
+      "latitude": 40.39333333333333,
+      "latitude_unit": "degree",
+      "longitude": 117.575,
+      "longitude_unit": "degree",
+      "name": "Beijing XingLong Observatory",
+      "source": "IRAF Observatory Database",
+      "timezone": "Asia/Shanghai"
+    },
+    "apo": {
+      "aliases": [
+        "Apache Point Observatory",
+        "Apache Point"
+      ],
+      "elevation": 2798,
+      "elevation_unit": "meter",
+      "latitude": 32.78,
+      "latitude_unit": "degree",
+      "longitude": 254.17999999999998,
+      "longitude_unit": "degree",
+      "name": "Apache Point Observatory",
+      "source": "IRAF Observatory Database",
+      "timezone": "US/Mountain"
+    },
+    "kpno": {
+      "aliases": [
+        "Kitt Peak",
+        "Kitt Peak National Observatory"
+      ],
+      "elevation": 2120,
+      "elevation_unit": "meter",
+      "latitude": 31.96333333333333,
+      "latitude_unit": "degree",
+      "longitude": 248.4,
+      "longitude_unit": "degree",
+      "name": "Kitt Peak National Observatory",
+      "source": "IRAF Observatory Database",
+      "timezone": "US/Arizona"
+    },
+    "lco": {
+      "aliases": [
+        "Las Campanas Observatory"
+      ],
+      "elevation": 2282,
+      "elevation_unit": "meter",
+      "latitude": -29.003333333333334,
+      "latitude_unit": "degree",
+      "longitude": 289.29833333333335,
+      "longitude_unit": "degree",
+      "name": "Las Campanas Observatory",
+      "source": "IRAF Observatory Database",
+      "timezone": "Chile/Continental"
+    },
+    "sso": {
+      "aliases": [
+        "Siding Spring Observatory"
+      ],
+      "elevation": 1149,
+      "elevation_unit": "meter",
+      "latitude": -31.27336111111111,
+      "latitude_unit": "degree",
+      "longitude": 149.06119444444445,
+      "longitude_unit": "degree",
+      "name": "Siding Spring Observatory",
+      "source": "IRAF Observatory Database",
+      "timezone": "Australia/Sydney"
+    }
+  },
+  "source": "https://github.com/astropy/astropy-data/blob/gh-pages/coordinates/sites.json",
+  "source_sha256": "46ce77425951e9faddf935a2ad83b6f4da57f318d4674f70adaf78da023e1d60"
+}

@@ -1,5 +1,7 @@
 # Dynamic_Made_Easy
 
+An easy-use tool to calculate dynamical and orbital parameters for given star, and evaluate its Galactic origin.
+
 单颗恒星的运动学与动力学分析工具。通过中文网页查询 Gaia、选用距离和视向速度，再用 Agama 计算轨道与作用量。程序默认执行 10,000 次联合 Monte Carlo，可用同一批观测样本查看银河系子结构、DTG、星流、球状星团和矮星系关联。
 
 ## 1. 准备环境
